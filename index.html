@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Docimeon Stone: natural marble, travertine, limestone and onyx from İscehisar, Afyonkarahisar. Quarry, production and installation for hotels, villas, mosques and residences.">
+<link rel="icon" href="img/coin.png">
+<title>Docimeon Stone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday showroom, calm and premium
+   IDEA a slab rack: each stone is a polished capsule you pull one way or the other
+   PICTURE the stack of stone capsules itself, textures edge to edge
+   COLOUR night #161513 ground, ivory ink, bronze #B08D57 for projects, stone-grey #8F8A82 for slabs
+   TYPE Cinzel display + Inter text
+   LAYOUT laptop: filters + stack left, sticky viewer right; phone: stack full width, viewer opens as a sheet */
+:root{color-scheme:dark;--bg:#161513;--bg2:#1F1D1A;--ink:#F3EFE8;--muted:#A39C90;--line:#34302B;--bronze:#B08D57;--slab:#8F8A82}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto;display:grid;gap:clamp(24px,4vw,56px)}
+@media(min-width:900px){.wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:start}}
+h1,.h1{font-family:Cinzel,serif;font-weight:600;font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.01em;margin:0}
+.lede{color:var(--muted);margin:12px 0 0;max-width:46ch}
+.tools{display:grid;gap:12px;margin:22px 0 6px}
+.search{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:11px 18px}
+.search:focus{outline:2px solid var(--bronze);outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+#mats .chip{font-weight:600}
+@media(max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-4px;padding:2px 4px}.chips::-webkit-scrollbar{display:none}.chip{flex:none}}
+.meta{align-items:center}
+.seg{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;color:var(--muted);font:inherit;font-size:13px;padding:6px 12px;border-radius:999px;cursor:pointer;min-height:32px}
+.seg button[aria-pressed=true]{background:var(--ink);color:#161513}
+.chip{display:flex;align-items:center;gap:7px;border:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:14px;padding:7px 12px;border-radius:999px;cursor:pointer;min-height:36px}
+.chip i{width:12px;height:12px;border-radius:50%;border:1px solid rgba(255,255,255,.25);display:block}
+.chip[aria-pressed=true]{border-color:var(--bronze);background:rgba(176,141,87,.16)}
+.meta{display:flex;justify-content:space-between;gap:12px;margin:10px 0 12px;font-size:14px;color:var(--muted)}
+.legend{display:flex;gap:16px;font-weight:500}
+.legend .l{color:var(--slab)}.legend .r{color:var(--bronze)}
+.group{font-family:Cinzel,serif;font-size:15px;color:var(--bronze);margin:18px 0 10px;letter-spacing:.03em}
+.stack{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.row{position:relative;height:clamp(68px,8vw,84px);border-radius:999px;overflow:hidden;background:var(--bg2)}
+.under{position:absolute;inset:0;display:flex;justify-content:space-between;align-items:center;padding:0 24px;font-size:14px;font-weight:600}
+.under .p{color:var(--bronze)}.under .s{color:var(--slab)}
+.pill{position:absolute;inset:0;border:0;padding:0;border-radius:999px;cursor:grab;touch-action:pan-y;background:#2a2723;overflow:hidden;box-shadow:inset 0 -10px 18px rgba(0,0,0,.28);transition:transform .35s cubic-bezier(.2,.8,.2,1);display:flex;align-items:center;justify-content:flex-end;padding-right:10px;font:inherit;color:inherit;user-select:none;-webkit-user-select:none}
+.pill img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.pill::after{content:"";position:absolute;inset:0;border-radius:999px;box-shadow:inset 0 -10px 18px rgba(0,0,0,.28),inset 0 6px 10px rgba(255,255,255,.18);pointer-events:none}
+.pill:active{cursor:grabbing}
+.pill.drag{transition:none}
+.pill:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}
+.name{position:relative;z-index:1;background:rgba(18,17,15,.84);color:var(--ink);border-radius:999px;padding:7px 14px;font-family:Cinzel,serif;font-size:13px;font-weight:600;letter-spacing:.03em;white-space:nowrap;max-width:calc(100% - 20px);overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;gap:8px}
+.name b{width:7px;height:7px;border-radius:50%;background:var(--bronze);flex:none}
+.name b.ai{background:transparent;border:1px solid var(--muted)}
+.row.sel .name{background:var(--bronze);color:#161513}
+.row.sel .name b{background:#161513}
+.note{color:var(--muted);font-size:13px;margin:16px 0 0}
+.hint{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;margin:18px 0 4px;padding:10px 14px;background:rgba(22,21,19,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:999px}
+.hint .side{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;white-space:nowrap}
+.hint .side.l{color:var(--slab)}.hint .side.r{color:var(--bronze)}
+.hint svg{flex:none}
+.track{position:relative;height:30px;border-radius:999px;background:repeating-linear-gradient(90deg,var(--line) 0 2px,transparent 2px 10px);background-size:100% 2px;background-position:center;background-repeat:no-repeat}
+.thumb{position:absolute;left:50%;top:0;width:58%;height:30px;margin-left:-29%;border-radius:999px;background:linear-gradient(100deg,#e9e4dc,#cfc6b8 40%,#f3efe8 55%,#bdb3a4);box-shadow:inset 0 -4px 6px rgba(0,0,0,.25),0 2px 8px rgba(0,0,0,.4);animation:sway 3.2s cubic-bezier(.45,0,.2,1) infinite}
+.thumb::after{content:"";position:absolute;left:50%;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:rgba(22,21,19,.75);box-shadow:0 0 0 4px rgba(176,141,87,.35)}
+@keyframes sway{0%,100%{transform:translateX(0)}25%{transform:translateX(-34%)}35%{transform:translateX(-34%)}60%{transform:translateX(34%)}70%{transform:translateX(34%)}}
+.code{font-family:Inter,sans-serif;font-size:11px;font-weight:600;letter-spacing:.06em;color:var(--muted)}
+.row.sel .code{color:#3a2f20}
+.tag{font-family:Inter,sans-serif;font-size:10px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--bronze);border:1px solid rgba(176,141,87,.5);border-radius:999px;padding:1px 6px}
+.group{display:flex;align-items:baseline;gap:10px}
+.group span{font-family:Inter,sans-serif;font-size:13px;color:var(--muted);letter-spacing:0}
+@media(prefers-reduced-motion:reduce){.thumb{animation:none}}
+.empty-list{color:var(--muted);padding:24px 0}
+.viewer{background:var(--bg2);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+@media(min-width:900px){.viewer{position:sticky;top:24px;height:min(640px,calc(100svh - 48px))}.close{display:none}}
+@media(max-width:899px){.viewer{position:fixed;inset:0;z-index:20;border-radius:0;border:0;transform:translateY(100%);transition:transform .35s cubic-bezier(.2,.8,.2,1);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}.viewer.open{transform:none}}
+.vh{display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.vh h2{font-family:Cinzel,serif;font-size:22px;font-weight:600;margin:0;flex:1;line-height:1.15;min-width:8em}
+.tabs{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.tabs button{border:0;background:none;color:var(--muted);font:inherit;font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;cursor:pointer;min-height:36px}
+.tabs button[aria-pressed=true][data-m=slabs]{background:var(--slab);color:#161513}
+.tabs button[aria-pressed=true][data-m=projects]{background:var(--bronze);color:#161513}
+.tabs button[aria-pressed=true][data-m=rep]{background:#6E4A63;color:#F3EFE8}
+.close{border:1px solid var(--line);background:none;color:var(--ink);width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer}
+.car{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;min-height:300px}
+.car::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;position:relative;margin:0}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide.fit{display:grid;place-items:center;padding:20px 20px 64px;background:radial-gradient(120% 90% at 50% 40%,#211f1b,#141311)}
+.frame{background:#1c1a17;border:1px solid rgba(176,141,87,.5);border-radius:10px;padding:10px;box-shadow:0 18px 40px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.03);width:100%}
+.frame img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 0 0 1px rgba(0,0,0,.6)}
+.slide.fit .frame img{position:static;inset:auto}
+.stages{display:flex;margin-top:8px;border-top:1px solid rgba(176,141,87,.25);padding-top:8px}
+.stages span{flex:1;font-size:12px;letter-spacing:.03em;color:var(--muted);padding-left:4px}
+.stages span+span{border-left:1px solid rgba(176,141,87,.2);padding-left:10px}
+.book{max-width:1280px;margin:56px auto 0;padding:0 16px 64px}
+.book h2{font-family:Cinzel,serif;font-size:clamp(24px,3vw,32px);font-weight:600;margin:0 0 6px}
+.book>p{color:var(--muted);margin:0 0 24px;max-width:60ch}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.cats button{font:inherit;font-size:13px;letter-spacing:.02em;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:inherit;cursor:pointer}
+.cats button[aria-selected="true"]{background:#b08a5a;border-color:#b08a5a;color:#14110e}
+.cats button span{opacity:.6;margin-left:6px}
+.bcard[hidden]{display:none}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:20px;list-style:none;margin:0;padding:0}
+.bcard{background:var(--bg2);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.bcard{padding:14px}
+.gstrip{display:flex;gap:6px;overflow-x:auto;margin-top:10px;padding-bottom:4px;scrollbar-width:thin}
+.gstrip button{flex:0 0 auto;width:84px;height:60px;padding:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#000;cursor:pointer}
+.gstrip button{background-repeat:no-repeat}
+.gcount{font-size:12px;opacity:.7;margin-top:8px}
+#lb{position:fixed;inset:0;z-index:999;background:rgba(10,9,8,.94);display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:16px}
+#lb.on{display:flex}
+#lb .lbimg{width:min(1040px,92vw,calc(74vh*520/380));aspect-ratio:520/380;background-repeat:no-repeat;border:8px solid #f3efe8;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#lb .lbt{color:#e9e2d6;font-size:14px;text-align:center}
+#lb button{background:none;border:1px solid #8a7a62;color:#e9e2d6;border-radius:999px;width:44px;height:44px;font-size:20px;cursor:pointer}
+#lb .lbnav{display:flex;gap:16px;align-items:center}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.mgrid li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.mgrid .mtile{width:100%;aspect-ratio:1;background-image:url('img/mosaics.webp');background-size:1200% 800%;background-repeat:no-repeat}
+.bmeta{padding:12px 4px 2px;display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.bcard b{font-weight:600}
+.bmeta span{font-size:13px;color:var(--muted)}
+.bmeta span.tbc{color:var(--bronze)}
+.slide figcaption{position:absolute;left:14px;bottom:14px;background:rgba(18,17,15,.82);padding:6px 12px;border-radius:999px;font-size:13px}
+.empty{flex:1;display:grid;place-items:center;text-align:center;padding:32px;color:var(--muted)}
+.empty b{display:block;color:var(--ink);font-weight:600;margin-bottom:6px}
+.vf{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.nav{display:flex;gap:8px}
+.nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font-size:18px;cursor:pointer}
+.nav button:disabled{opacity:.35;cursor:default}
+@media(prefers-reduced-motion:reduce){.pill,.viewer{transition:none}}
+
+.story{position:relative;max-width:1280px;margin:64px auto 0;padding:clamp(28px,5vw,64px) clamp(16px,4vw,56px);border-radius:18px;overflow:hidden;color:#2b2016;background:radial-gradient(120% 90% at 20% 10%,#f3e6cc 0%,#e7d3ad 55%,#cdb38a 100%)}
+.story::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(80,55,30,.035) 0 1px,transparent 1px 3px),radial-gradient(140% 100% at 50% 50%,transparent 55%,rgba(60,38,18,.35) 100%);pointer-events:none}
+.story-in{position:relative;display:grid;gap:clamp(24px,4vw,56px);align-items:center}
+@media(min-width:900px){.story-in{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
+.photos{position:relative;min-height:260px}
+.polaroid{background:#f8f1e3;padding:10px 10px 34px;box-shadow:0 14px 30px rgba(50,30,10,.35);border-radius:3px}
+.polaroid img{display:block;width:100%;height:auto;filter:contrast(1.02)}
+.polaroid span{display:block;font-family:Cinzel,serif;font-size:13px;color:#6b5236;margin-top:8px;letter-spacing:.04em}
+.p1{transform:rotate(-1.6deg);width:100%}
+.p2{position:absolute;right:-22px;bottom:-48px;width:clamp(110px,22%,170px);transform:rotate(3deg)}
+@media(max-width:600px){.p2{display:none}}
+.story h2{font-family:Cinzel,serif;font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin:0 0 14px;color:#2b2016}
+.story .kick{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#7a5a36;margin:0 0 10px}
+.story p{margin:0 0 14px;max-width:52ch;color:#3a2c1e}
+.story .sig{font-family:Cinzel,serif;font-size:15px;color:#6b5236;border-top:1px solid rgba(107,82,54,.35);padding-top:14px;margin-top:20px}
+
+.top{position:sticky;top:0;z-index:30;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));background:rgba(18,17,15,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#12110f;z-index:31}
+.top-in{max-width:1280px;margin:0 auto;display:flex;align-items:center;gap:20px;height:64px;position:relative}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);flex:none}
+.brand img{width:38px;height:38px}
+.brand .wm{height:20px;width:auto;display:block}
+.brand small{display:block;font-family:Cinzel,serif;font-size:10px;letter-spacing:.28em;color:var(--bronze);margin-top:4px}
+.menu{display:flex;gap:4px;margin-left:auto;align-items:center}
+.menu a{color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:999px}
+.menu a:hover{background:rgba(255,255,255,.06)}
+.menu a.shop{border:1px solid var(--bronze);color:var(--bronze);margin-left:6px}
+.mbtn{display:none;margin-left:auto;background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;font:inherit;font-size:14px;padding:8px 14px;min-height:40px;cursor:pointer}
+@media(max-width:860px){.mbtn{display:block}.menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;background:#12110f;border-bottom:1px solid var(--line);padding:8px max(4vw,16px) 16px}.menu.open{display:flex}.menu a{padding:12px 4px;border-radius:0;border-bottom:1px solid var(--line)}.menu a.shop{margin:12px 0 0;text-align:center;border-radius:999px}}
+.hero{position:relative;min-height:min(86svh,780px);display:grid;align-items:end;background:#0d0c0b url('img/hero.webp') center 40%/cover no-repeat;padding:clamp(28px,5vw,64px) max(5vw,16px,env(safe-area-inset-left,0px)) clamp(28px,4vw,48px)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,12,11,.15) 0%,rgba(13,12,11,.25) 40%,rgba(13,12,11,.88) 100%),linear-gradient(90deg,rgba(13,12,11,.6) 0%,transparent 60%)}
+.hero-in{position:relative;max-width:1280px;width:100%;margin:0 auto;display:grid;gap:28px}
+.hero h1{font-size:clamp(36px,5.6vw,68px);max-width:15ch;line-height:1.04;text-wrap:balance}
+.hero p{max-width:52ch;font-size:clamp(16px,1.5vw,18px);color:#E6DFD3;margin:0}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:13px 22px;border-radius:999px;min-height:48px}
+.btn.p{background:var(--bronze);color:#14110e}
+.btn.s{border:1px solid rgba(243,239,232,.5);color:var(--ink);background:rgba(18,17,15,.35)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:1px;background:rgba(243,239,232,.18);border:1px solid rgba(243,239,232,.18);border-radius:14px;overflow:hidden;max-width:820px}
+.figs div{background:rgba(18,17,15,.72);padding:14px 18px}
+.figs b{display:block;font-family:Cinzel,serif;font-size:clamp(24px,2.6vw,32px);font-weight:600;color:var(--ink);line-height:1.1}
+.figs span{font-size:13px;color:#C9C1B4}
+.sect{scroll-margin-top:80px}
+.hero .where{font-size:14px;color:#D8D0C3;margin:-12px 0 0;letter-spacing:.01em}
+.eyebrow{font-family:Cinzel,serif;font-size:14px;color:var(--bronze);margin:0 0 8px;letter-spacing:.06em}
+.contact{max-width:1280px;margin:64px auto 0;padding:0 16px 24px}
+.contact-in{display:grid;gap:24px;background:linear-gradient(135deg,#221f1b,#1a1815);border:1px solid var(--line);border-radius:18px;padding:clamp(24px,4vw,48px)}
+@media(min-width:900px){.contact-in{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+.contact h2{font-family:Cinzel,serif;font-size:clamp(26px,3.2vw,38px);margin:0 0 12px;line-height:1.1}
+.contact p{color:var(--muted);margin:0 0 20px;max-width:46ch}
+.cards{display:grid;gap:12px}
+.ci{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15px}
+.ci span{color:var(--muted);font-size:13px}
+.ci a{color:var(--ink)}
+.foot{max-width:1280px;margin:0 auto;padding:28px 16px calc(28px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+.foot a{color:var(--muted)}
+</style>
+</head>
+<body>
+
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#top" aria-label="Docimeon Stone, home"><img src="img/coin.png" alt="" width="38" height="38"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 734 124" class="wm" role="img" aria-label="Docimeon" style="color:#F3EFE8"><g ><g transform="translate(0 0)"><path d="M0 0 V100 M0 0 H20 C74 0 74 100 20 100 H0" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="0" r="6.2" fill="#F3EFE8"/><circle cx="0" cy="100" r="6.2" fill="#F3EFE8"/></g><g transform="translate(92 0)"><path d="M36 0 C 76 0, 76 100, 36 100 C -4 100, -4 0, 36 0 Z" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(194 0)"><path d="M66 16 C 54 -2, 8 -4, 4 50 C 8 104, 54 102, 66 84" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="66" cy="16" r="6.2" fill="#F3EFE8"/><circle cx="66" cy="84" r="6.2" fill="#F3EFE8"/></g><g transform="translate(292 0)"><path d="M8 0 V100" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="0" r="6.2" fill="#F3EFE8"/><circle cx="8" cy="100" r="6.2" fill="#F3EFE8"/></g><g transform="translate(338 0)"><path d="M0 100 L12 0 L39 64 L66 0 L78 100" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="100" r="6.2" fill="#F3EFE8"/><circle cx="78" cy="100" r="6.2" fill="#F3EFE8"/></g><g transform="translate(446 0)"><path d="M66 16 C 54 -2, 8 -4, 4 50 C 8 104, 54 102, 66 84 M5 50 H50" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="66" cy="16" r="6.2" fill="#F3EFE8"/><circle cx="66" cy="84" r="6.2" fill="#F3EFE8"/><circle cx="50" cy="50" r="6.2" fill="#F3EFE8"/></g><g transform="translate(544 0)"><path d="M36 0 C 76 0, 76 100, 36 100 C -4 100, -4 0, 36 0 Z" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(646 0)"><path d="M0 100 V0 L64 100 V0" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="100" r="6.2" fill="#F3EFE8"/><circle cx="64" cy="0" r="6.2" fill="#F3EFE8"/></g></g></svg><small>Stone · İscehisar</small></span></a>
+    <button type="button" class="mbtn" id="mbtn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="#stones">Stones</a><a href="#projects">Projects</a><a href="#production">Production</a><a href="#story">Our story</a><a href="#mosaics">Mosaics</a><a href="#contact">Contact</a><a class="shop" href="https://docimeonhome.com">Shop</a>
+    </nav>
+  </div>
+</header>
+<section class="hero" id="top" aria-labelledby="heroT">
+  <div class="hero-in">
+    <div>
+      <p class="eyebrow">Docimeon Stone</p>
+      <h1 id="heroT">Natural stone from the hills of ancient Dokimeion</h1>
+    </div>
+    <p>Marble, travertine, limestone and onyx, cut and finished in our own workshop in İscehisar and installed in hotels, villas, mosques and residences in Türkiye and abroad.</p>
+    <div class="ctas"><a class="btn p" href="#stones">Explore our stones</a><a class="btn s" href="#projects">See the projects</a></div>
+    <div class="figs"><div><b id="fStones">213</b><span>stones in the catalogue</span></div><div><b id="fProj">54</b><span>projects with photos</span></div><div><b>7</b><span>countries delivered</span></div><div><b>İscehisar</b><span>own quarry region and workshop</span></div></div>
+    <p class="where">Delivered to Türkiye · Hungary · Sweden · France · Libya · United States · Uzbekistan</p>
+  </div>
+</section>
+<main class="band">
+  <div class="wrap sect" id="stones">
+    <section>
+      <p class="eyebrow">Stone catalogue</p>
+      <h2 class="h1">Choose your stone</h2>
+      <p class="lede">Pull a stone to the right to see projects made with it. Pull it to the left to see the slabs.</p>
+      <div class="tools">
+        <input class="search" id="q" type="search" placeholder="Search by name, code or material" aria-label="Search stones">
+        <div class="chips" id="mats" role="group" aria-label="Stone type"></div>
+        <div class="chips" id="chips" role="group" aria-label="Colour"></div>
+      </div>
+      <div class="hint" role="note" aria-label="Swipe a stone left for slabs, right for projects">
+        <span class="side l"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Slabs</span>
+        <span class="track" aria-hidden="true"><span class="thumb"></span></span>
+        <span class="side r">Projects<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="meta"><span id="cnt"></span><div class="seg" role="group" aria-label="Group by"><button type="button" data-v="mat" aria-pressed="true">By type</button><button type="button" data-v="col" aria-pressed="false">By colour</button></div></div>
+      <div id="list"></div>
+      <p class="note">Prototype. Filled dot: real slab photo. Hollow dot: representative AI texture until a real photo is added. Within each type, stones follow the colour chart order (DS codes).</p>
+    </section>
+    <aside class="viewer" id="viewer" aria-live="polite">
+      <div class="vh">
+        <h2 id="vTitle">Onyx</h2>
+        <div class="tabs" role="group" aria-label="View">
+          <button type="button" data-m="slabs" aria-pressed="false">Slabs</button>
+          <button type="button" data-m="projects" aria-pressed="true">Projects</button>
+          <button type="button" data-m="rep" aria-pressed="false">Representative</button>
+        </div>
+        <button type="button" class="close" id="close" aria-label="Close">×</button>
+      </div>
+      <div class="car" id="car" tabindex="0"></div>
+      <div class="vf"><span id="count">1 / 2</span><div class="nav"><button type="button" id="prev" aria-label="Previous">←</button><button type="button" id="next" aria-label="Next">→</button></div></div>
+    </aside>
+  </div>
+
+  <section class="book sect" id="projects" aria-labelledby="bookT">
+    <p class="eyebrow">Projects</p>
+    <h2 id="bookT">Project book</h2>
+    <p>From construction to completion. Each panel set follows one site: rough works, stone installation and the finished space.</p>
+    <div class="cats" id="bcats" role="tablist" aria-label="Project categories"></div>
+    <ul class="bgrid" id="bgrid"></ul>
+  </section>
+  <section class="book sect" id="production" aria-labelledby="prodT">
+    <p class="eyebrow">Workshop</p>
+    <h2 id="prodT">Inside our production</h2>
+    <p>From quarry block to packed crate: cutting, calibrating, profiling, finishing and export packing in our own workshops.</p>
+    <ul class="bgrid" id="pgrid"></ul>
+  </section>
+  <section class="story sect" id="story" aria-labelledby="storyT">
+    <div class="story-in">
+      <div class="photos">
+        <figure class="polaroid p1" style="margin:0"><img src="img/about-quarry.webp" alt="Grandfather and grandson in an Afyon marble quarry" loading="lazy" decoding="async"><span>Afyon quarries · with our grandfather</span></figure>
+        <figure class="polaroid p2" style="margin:0"><img src="img/about-pointing.webp" alt="Grandfather pointing across the quarry floor" loading="lazy" decoding="async"></figure>
+      </div>
+      <div>
+        <p class="kick" lang="en">Our story</p>
+        <h2 id="storyT">A family trade, passed down</h2>
+        <p>Marble is our family trade. Our grandfather spent his life in the quarries of Afyon, reading each bench of stone before it was cut. We grew up beside him on the quarry floor, and we still work the way he taught us: by eye, by hand and with patience.</p>
+        <p>Docimeon takes its name from ancient Dokimeion, the marble city of Phrygia near today's İscehisar, whose stone once travelled as far as Rome. Every block we select still begins in these same hills.</p>
+        <p class="sig">Dedicated to the memory of our grandfather, who taught us to read the stone.</p>
+      </div>
+    </div>
+  </section>
+  <section class="book sect" id="mosaics" aria-labelledby="mosT">
+    <p class="eyebrow">Collection</p>
+    <h2 id="mosT">Mosaic collection</h2>
+    <p>Hand-assembled natural stone mosaics in marble, travertine and limestone: hexagon, herringbone, chevron, basket weave, arabesque, fish scale and bespoke patterns.</p>
+    <ul class="mgrid" id="mgrid"></ul>
+  </section>
+  <section class="contact sect" id="contact" aria-labelledby="conT">
+    <div class="contact-in">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2 id="conT">Tell us about your project</h2>
+        <p>Send drawings, quantities or a photo of the space. We reply with stone options, samples and a quotation, usually within two working days.</p>
+        <div class="ctas"><a class="btn p" href="mailto:info@docimeonstone.com?subject=Project%20enquiry">Request a quote</a><a class="btn s" href="https://wa.me/905326599619">WhatsApp</a></div>
+      </div>
+      <div class="cards">
+        <div class="ci"><span>Email</span><a href="mailto:info@docimeonstone.com">info@docimeonstone.com</a></div>
+        <div class="ci"><span>Phone</span><a href="tel:+905326599619">+90 532 659 96 19</a></div>
+        <div class="ci"><span>Office</span><div>Sinanoğlu Sokak No: 13/1, İscehisar, Afyonkarahisar, Türkiye</div></div>
+        <div class="ci"><span>Workshop</span><div>İscehisar Küçük Sanayi Sitesi No: 54, İscehisar, Afyonkarahisar</div></div>
+        <div class="ci"><span>Tables</span><a href="https://docimeonhome.com">Marble tables and furniture at Docimeon Home</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot"><span>© Docimeon Stone Mermer İthalat İhracat Ltd. Şti.</span><span>İscehisar, Afyonkarahisar · <a href="#top">Back to top</a></span></footer>
+
+<script src="data.js"></script>
+<script src="gal.js"></script>
+<script>
+{
+const COLORS = [['all','All',''],[1,'1000 Beige & gold','#c9a46a'],[3,'3000 Red & pink','#a33b35'],[4,'4000 Violet','#6e3d6b'],[5,'5000 Blue','#4d6f93'],[6,'6000 Green','#2f6b45'],[7,'7000 Grey','#8d8a86'],[8,'8000 Brown','#6b4a2e'],[9,'9000 White & black','linear-gradient(90deg,#f1ede6 50%,#141414 50%)']];
+const GNAME = {1:'Beige & gold',3:'Red & pink',4:'Violet',5:'Blue',6:'Green',7:'Grey',8:'Brown',9:'White & black'};
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const BOOK = [
+ ['img/col-kemerburgaz.webp','Villa · Kemerburgaz, Istanbul','Vanilla Beige Marble','Construction|Installation|Completed'],
+ ['img/col-konya.webp','Mosque Complex · Konya','Galala Limestone','Construction|Installation|Completed'],
+ ['img/col-buyukada.webp','Mansion · Büyükada, Istanbul','Tundra Gray','Construction|Installation|Completed'],
+ ['img/col-izmir.webp','Villa · Çeşme, İzmir','Silver Travertine','Construction|Installation|Completed'],
+ ['img/col-sisli-onyx.webp','Onyx Bar · Şişli Residence, Istanbul','Satin Onyx','Slab|Fabrication|Completed'],
+ ['img/col-edirne.webp','Palace Restoration · Edirne','Marmara White','Site|Carving|Installation'],
+ ['img/col-bursa.webp','Dervish Lodge Fountain · Bursa','Marmara White',''],
+ ['img/col-limestone-tatami.webp','Tatami Limestone Facade','Limestone','Construction|Installation|Completed'],
+ ['img/col-tundra.webp','Entrance Hall · Floor and Wall','Tundra Gray','Installation|Completed'],
+ ['img/col-classic-light.webp','Split-Face Garden Wall','Classic Light Travertine',''],
+ ['img/col-taksim.webp','Mosque · Taksim, Istanbul','Facade: Limestone and Light Emperador · Floor: Burdur Beige and Dark Emperador',''],
+ ['img/col-hamam.webp','Turkish Bath · Five-Star Hotel, Bosphorus','Marmara Equator',''],
+ ['img/col-kirklareli.webp','Villa Terrace · Kırklareli','Tundra Gray','Construction|Installation|Completed'],
+ ['img/col-silivri.webp','Farm Pool · Silivri','Tundra Gray',''],
+ ['img/col-ankara.webp','Hotel Lift Lobby · Ankara','Sivec','Construction|Installation|Completed'],
+ ['img/col-stockholm.webp','Restaurant Arches and Niches · Stockholm','Limestone','Production|Installation|Completed'],
+ ['img/col-hungary-bath.webp','Hotel Bathroom Vanity · Hungary','Marmara Panda','Frame|Installation|Completed'],
+ ['img/col-hungary-counter.webp','Hotel Vanity Counters · Hungary','Salmon Onyx · Black Pearl','Construction|Fabrication|Completed'],
+ ['img/col-nantes.webp','Villa Floor · Nantes, France','Muğla White','Construction|Installation|Completed'],
+ ['img/col-bodrum.webp','Floor Restoration · Yalıkavak, Bodrum','Rustic Green Limestone','Before|Restoration|Completed'],
+ ['img/col-kirklareli-bath.webp','Classic Bathroom · Kırklareli','Burdur Beige','Installation|Detail|Completed'],
+ ['img/col-bursa-gumustepe.webp','Garden Wall · Gümüştepe, Bursa','Classic Travertine Cross Cut','Foundation|Installation|Completed'],
+ ['img/col-silivri-facade.webp','Farm House Facade · Silivri','Limestone','Production|Completed'],
+ ['img/col-silivri-villa.webp','Villa Facade · Silivri','Travertine','Construction|Installation|Completed'],
+ ['img/col-silivri-mosaic.webp','Stone Mosaic Panel · Silivri','Mixed Colour Natural Stone',''],
+ ['img/col-maslak.webp','Residence · Maslak, Istanbul','Tundra Gray',''],
+ ['img/col-mimarsinan.webp','Villa Fireplace · Mimarsinan','Travertine',''],
+ ['img/col-alacadag.webp','Limestone Quarry · Alacadağ','Limestone','Quarry|Blocks|Surface'],
+ ['img/col-yesilyurt.webp','Limestone Slabs · Yeşilyurt','Limestone','Slabs|Surface|Ready to Ship'],
+ ['img/col-huseyinalan.webp','Mosque · Hüseyinalan, Uludağ','Travertine','Construction|Cladding'],
+ ['img/col-altinova.webp','Villa Facade · Altınova','Limestone','Construction|Installation|Completed'],
+ ['img/col-omerli.webp','Villa Residences · Ömerli','Muğla White','Construction|Installation|Completed'],
+ ['img/col-maslak-ofis.webp','Office Lobby · Maslak, Istanbul','Floor: Vanilla · Border: Light Emperador','Construction|Installation|Completed'],
+ ['img/grid-uludag-spa.webp','Hotel Spa and Turkish Bath · Uludağ, Bursa','Marmara',''],
+ ['img/grid-uskudar-hamam.webp','Turkish Bath · Üsküdar, Istanbul','Afyon White',''],
+ ['img/grid-karaagac.webp','Villa Feature Wall · Karaağaç, Istanbul','Black Pearl',''],
+ ['img/grid-alkent.webp','Villa · Alkent 2000, Büyükçekmece','Mixed Colour Natural Stone',''],
+ ['img/grid-zekeriyakoy-bath.webp','Villa Bathrooms · Zekeriyaköy, Istanbul','Silver Dragon',''],
+ ['img/grid-buyukcekmece-showroom.webp','Factory Showroom Floors · Büyükçekmece','Alexander Black',''],
+ ['img/grid-zekeriyakoy-facade.webp','Villa Facade · Zekeriyaköy, Istanbul','Limestone',''],
+ ['img/grid-sultanbeyli.webp','Wedding Hall Floors · Sultanbeyli, Istanbul','Vanilla',''],
+ ['img/grid-usa.webp','Residence · Fluted Facade and Fireplace Wall · USA','Limestone',''],
+ ['img/grid-hungary-lobby.webp','Hotel Lobby and Reception · Hungary','Nero Picasso',''],
+ ['img/col-movenpick.webp','Hotel Spa, Pool and Turkish Bath · Marmara Sea, Istanbul','Tundra Gray',''],
+ ['img/col-fior.webp','Kitchen Countertop and Island','Fior di Bosco',''],
+ ['img/col-fireplace.webp','Limestone Fireplace Lounge','Limestone',''],
+ ['img/col-mihrap.webp','Carved Limestone Mihrab','Limestone','Carving|Detail|Assembly'],
+ ['img/col-gokturk.webp','Villa Facade · Göktürk, Istanbul','',''],
+ ['img/col-eskisehir.webp','Residence Sills and Steps · Eskişehir','Burdur Beige',''],
+ ['img/col-libya.webp','Export Vanities and Floor Inlays · Libya','Pietra Grey',''],
+ ['img/col-amorf.webp','Sculpted Stone Reception Pieces','Pietra Grey',''],
+ ['img/col-abd.webp','Residences · Travertine Interiors, Pools and Gates · USA','Travertine',''],
+ ['img/col-clfloor.webp','Travertine Floors · Kitchen, Hall and Bathroom','Classic Light Travertine',''],
+ ['img/col-dokimeion.webp','Ancient Dokimeion Marble Heritage · İscehisar','Dokimeion Marble',''],
+];
+const TITLE = Object.fromEntries(BOOK.map(b => [b[0], b])); 
+const stages = g => g ? `<div class="stages">${g.split('|').map((x, i) => `<span>${String(i + 1).padStart(2, '0')} · ${esc(x)}</span>`).join('')}</div>` : '';
+const G = typeof GAL === 'object' ? GAL : {};
+const spr = (src, i) => { const [p, n] = G[src]; return `background-image:url('${p}');background-size:100% ${n * 100}%;background-position:0 ${n > 1 ? i / (n - 1) * 100 : 0}%`; };
+const gstrip = src => { const g = G[src]; if (!g) return ''; return `<div class="gcount">${g[1]} project photos</div><div class="gstrip">${Array.from({length: g[1]}, (_, i) => `<button type="button" data-g="${src}" data-i="${i}" aria-label="Open photo ${i + 1}" style="${spr(src, i)}"></button>`).join('')}</div>`; };
+const CATS = [['all','All projects'],['hotel','Hotels & Spas'],['villa','Villas & Residences'],['sacred','Mosques & Heritage'],['commercial','Restaurants & Commercial'],['intl','International'],['quarry','Quarry & Slabs']];
+const catOf = t => /Hungary|Stockholm|France|USA|Libya|Uzbekistan/.test(t) ? 'intl' : /Quarry|Slabs ·/.test(t) ? 'quarry' : /Hotel|Spa|Turkish Bath/.test(t) ? 'hotel' : /Mosque|Palace|Lodge|Mihrab|Heritage|Carved/.test(t) ? 'sacred' : /Restaurant|Office|Showroom|Wedding|Bar|Reception|Countertop|Sculpted/.test(t) ? 'commercial' : 'villa';
+const bcount = c => c === 'all' ? BOOK.length : BOOK.filter(b => catOf(b[1]) === c).length;
+$('bcats').innerHTML = CATS.filter(([c]) => bcount(c)).map(([c, n], i) => `<button type="button" role="tab" data-c="${c}" aria-selected="${i === 0}">${n}<span>${bcount(c)}</span></button>`).join('');
+$('bcats').addEventListener('click', e => { const b = e.target.closest('button[data-c]'); if (!b) return; $('bcats').querySelectorAll('button').forEach(x => x.setAttribute('aria-selected', x === b)); const c = b.dataset.c; $('bgrid').querySelectorAll('.bcard').forEach(li => li.hidden = c !== 'all' && li.dataset.c !== c); });
+$('bgrid').innerHTML = BOOK.map(([src, t, st, g]) => `<li class="bcard" data-c="${catOf(t)}"><div class="frame"><img src="${src}" alt="${esc(t)}" loading="lazy" decoding="async">${stages(g)}</div><div class="bmeta"><b>${esc(t)}</b><span class="${st ? '' : 'tbc'}">${esc(st || 'Stone to be confirmed')}</span></div>${gstrip(src)}</li>`).join('');
+const lb = document.createElement('div'); lb.id = 'lb'; lb.innerHTML = '<div class="lbimg" role="img" aria-label="Project photo"></div><div class="lbt"></div><div class="lbnav"><button type="button" data-d="-1" aria-label="Previous">‹</button><button type="button" data-x aria-label="Close">×</button><button type="button" data-d="1" aria-label="Next">›</button></div>'; document.body.appendChild(lb);
+let lbG = null, lbI = 0;
+const lbShow = () => { const n = G[lbG][1]; lb.querySelector('.lbimg').setAttribute('style', spr(lbG, lbI)); lb.querySelector('.lbt').textContent = `${TITLE[lbG] ? TITLE[lbG][1] : ''} · ${lbI + 1} / ${n}`; };
+$('bgrid').addEventListener('click', e => { const b = e.target.closest('button[data-g]'); if (!b) return; lbG = b.dataset.g; lbI = +b.dataset.i; lbShow(); lb.classList.add('on'); });
+lb.addEventListener('click', e => { const b = e.target.closest('button'); if (b && b.dataset.d) { const n = G[lbG][1]; lbI = (lbI + +b.dataset.d + n) % n; lbShow(); } else if ((b && 'x' in b.dataset) || e.target === lb) lb.classList.remove('on'); });
+document.addEventListener('keydown', e => { if (!lb.classList.contains('on')) return; if (e.key === 'Escape') lb.classList.remove('on'); if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const n = G[lbG][1]; lbI = (lbI + (e.key === 'ArrowRight' ? 1 : -1) + n) % n; lbShow(); } });
+const PROD = [
+ ['img/prod-limestone-slabs.webp','Limestone Slab Production · Calibrating, Polishing, Stacking'],
+ ['img/prod-gangsaw.webp','Gangsaw Block Cutting'],
+ ['img/prod-blocks.webp','Quarry Blocks · Selection, Marking and Transport'],
+ ['img/prod-fluted-profiling.webp','Fluted Surfaces and Profiled Pieces'],
+ ['img/prod-balustrades.webp','Balustrades · Turned and Installed'],
+ ['img/prod-dry-lay.webp','Dry Lay Inspection · Beige and Grey Marble Tiles'],
+ ['img/prod-packaging.webp','CNC Drilling and Export Packaging'],
+ ['img/prod-red-travertine.webp','Red Travertine · Tumbled Tiles'],
+ ['img/prod-fireplaces.webp','Carved Marble Fireplaces'],
+ ['img/prod-impregnation.webp','Impregnation · Sealed Grey Marble Slabs'],
+ ['img/prod-raked.webp','Raked and Split Limestone Surfaces'],
+ ['img/prod-beysehir-trays.webp','Beyşehir Black · Tray and Sink Mock-Ups'],
+ ['img/prod-bridge-saw.webp','Bridge Saw Cutting'],
+ ['img/prod-robot-profiling.webp','Robotic Profiling · Limestone Mouldings'],
+ ['img/prod-fluted-mockup.webp','Fluted Profile Mock-Ups'],
+ ['img/prod-sinks.webp','Carved Basins and Fluted Sinks'],
+];
+$('pgrid').innerHTML = PROD.map(([src, t]) => `<li class="bcard"><div class="frame"><img src="${src}" alt="${esc(t)}" loading="lazy" decoding="async"></div><div class="bmeta"><b>${esc(t)}</b></div></li>`).join('');
+$('mgrid').innerHTML = Array.from({length:96},(_, i) => `<li><div class="mtile" role="img" aria-label="Natural stone mosaic pattern" style="background-position:${(i % 12) / 11 * 100}% ${Math.floor(i / 12) / 7 * 100}%"></div></li>`).join('');
+const mb = document.getElementById('mbtn'), mn = document.getElementById('menu');
+mb.addEventListener('click', () => { const o = mn.classList.toggle('open'); mb.setAttribute('aria-expanded', o); });
+mn.addEventListener('click', e => { if (e.target.closest('a')) { mn.classList.remove('open'); mb.setAttribute('aria-expanded', false); } });
+document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (!a) return; const id = a.getAttribute('href').slice(1); const t = id === 'top' ? document.body : document.getElementById(id); if (!t) return; e.preventDefault(); const y = id === 'top' ? 0 : t.getBoundingClientRect().top + window.scrollY - 72; window.scrollTo({ top: y, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
+document.getElementById('fStones').textContent = S.length; document.getElementById('fProj').textContent = BOOK.length;
+const viewer = $('viewer'), car = $('car'), list = $('list');
+let cur = Math.max(0, S.findIndex(s => s.n === 'Calacatta Gold')), mode = 'rep', color = 'all', q = '', mat = 'all', view = 'mat';
+const MATS = ['Marble','Beige Marble','Travertine','Limestone','Onyx','Quartzite','Granite','Dolomite','Agate','Basalt'];
+$('mats').innerHTML = [['all','All types']].concat(MATS.map(m => [m, m + ' · ' + S.filter(s => s.k === m).length])).map(([k, l]) => `<button type="button" class="chip" data-k="${k}" aria-pressed="${k === 'all'}">${esc(l)}</button>`).join('');
+$('mats').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; mat = b.dataset.k; $('mats').querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); });
+document.querySelector('.seg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; view = b.dataset.v; document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); });
+
+$('chips').innerHTML = COLORS.map(([k, l, c]) => `<button type="button" class="chip" data-c="${k}" aria-pressed="${k === 'all'}">${c ? `<i style="background:${c}"></i>` : ''}${l}</button>`).join('');
+$('chips').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; color = b.dataset.c === 'all' ? 'all' : +b.dataset.c; $('chips').querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); });
+$('q').addEventListener('input', e => { q = e.target.value.trim().toLocaleLowerCase('tr'); render(); });
+
+function row(s, i) {
+  return `<li class="row${i === cur ? ' sel' : ''}" data-i="${i}"><div class="under" aria-hidden="true"><span class="p">Projects</span><span class="s">Slabs</span></div><button type="button" class="pill" aria-label="${esc(s.n)}: arrow right for projects, arrow left for slabs"><img src="${esc(s.strip)}" alt="" loading="lazy" decoding="async"><span class="name"><b class="${s.t === 'ai' ? 'ai' : ''}"></b><span class="code">${esc(s.code)}</span>${esc(s.n)}${s.own ? '<span class="tag">Docimeon</span>' : ''}</span></button></li>`;
+}
+function render() {
+  const match = s => (mat === 'all' || s.k === mat) && (color === 'all' || s.g === color) && (!q || (s.n + ' ' + s.code + ' ' + s.m).toLocaleLowerCase('tr').includes(q));
+  const groups = {};
+  const key = s => view === 'mat' ? s.k : s.g;
+  S.forEach((s, i) => { if (match(s)) (groups[key(s)] = groups[key(s)] || []).push(row(s, i)); });
+  const n = Object.values(groups).reduce((a, g) => a + g.length, 0);
+  $('cnt').textContent = n + (n === 1 ? ' stone' : ' stones');
+  const order = view === 'mat' ? MATS.filter(m => groups[m]) : Object.keys(groups).sort();
+  list.innerHTML = order.map(g => `<h2 class="group">${view === 'mat' ? esc(g) : g + '000'}<span>${view === 'mat' ? '' : GNAME[g] + ' · '}${groups[g].length}</span></h2><ul class="stack">${groups[g].join('')}</ul>`).join('') +
+    (n ? '' : '<p class="empty-list">No stone matches. Try another colour, code or name.</p>');
+  list.querySelectorAll('.row').forEach(bind);
+}
+
+function show(i, m, openSheet) {
+  cur = i; mode = m;
+  const s = S[i];
+  const items = m === 'projects' ? (s.proj || []) : m === 'rep' ? (s.rep || []).map(([src, l]) => [src, 'Representative · ' + l]) : s.slabs.map(src => [src, s.cap || (s.t === 'ai' ? 'Representative texture' : 'Slab photo')]);
+  $('vTitle').textContent = s.code + '  ' + s.n + (s.n.includes(s.m) ? '' : ' · ' + s.m);
+  viewer.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === m));
+  list.querySelectorAll('.row').forEach(r => r.classList.toggle('sel', +r.dataset.i === i));
+  car.innerHTML = items.length
+    ? items.map(([src, cap]) => { const b = TITLE[src]; return b ? `<figure class="slide fit"><div class="frame"><img src="${esc(src)}" alt="${esc(b[1])}">${stages(b[3])}</div><figcaption>${esc(b[1])}</figcaption></figure>` : `<figure class="slide"><img src="${esc(src)}" alt="${esc(s.n + ', ' + cap)}"><figcaption>${esc(cap)}</figcaption></figure>`; }).join('')
+    : `<div class="empty"><div><b>No project photos yet</b>${esc(s.n)} projects will appear here. See the Representative tab meanwhile.</div></div>`;
+  car.scrollLeft = 0; count();
+  if (openSheet) { viewer.classList.add('open'); $('close').focus({preventScroll:true}); }
+}
+function count() {
+  const s = S[cur], n = mode === 'projects' ? (s.proj || []).length : mode === 'rep' ? (s.rep || []).length : s.slabs.length;
+  const k = Math.round(car.scrollLeft / (car.clientWidth || 1));
+  $('count').textContent = n ? `${k + 1} / ${n}` : '0 / 0';
+  $('prev').disabled = k <= 0; $('next').disabled = k >= n - 1;
+}
+car.addEventListener('scroll', count, {passive:true});
+const go = d => car.scrollTo({left: car.scrollLeft + d * car.clientWidth, behavior:'smooth'});
+$('prev').onclick = () => go(-1); $('next').onclick = () => go(1);
+car.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') go(-1); if (e.key === 'ArrowRight') go(1); });
+viewer.querySelectorAll('.tabs button').forEach(b => b.onclick = () => show(cur, b.dataset.m, false));
+$('close').onclick = () => viewer.classList.remove('open');
+document.addEventListener('keydown', e => { if (e.key === 'Escape') viewer.classList.remove('open'); });
+
+function bind(row) {
+  const pill = row.querySelector('.pill'), i = +row.dataset.i;
+  let x0 = null, y0 = 0, dx = 0, horiz = false;
+  function fling(dir) {
+    pill.style.transform = `translateX(${dir * row.clientWidth}px)`;
+    setTimeout(() => { pill.style.transform = ''; show(i, dir > 0 ? ((S[i].proj || []).length ? 'projects' : 'rep') : 'slabs', true); }, 220);
+  }
+  function nudge() {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    pill.style.transform = 'translateX(36px)';
+    setTimeout(() => pill.style.transform = 'translateX(-36px)', 260);
+    setTimeout(() => pill.style.transform = '', 520);
+  }
+  const release = () => {
+    pill.classList.remove('drag');
+    const lim = row.clientWidth * 0.28;
+    if (dx > lim) fling(1); else if (dx < -lim) fling(-1); else pill.style.transform = '';
+    x0 = null; dx = 0; horiz = false;
+  };
+  pill.addEventListener('pointerdown', e => { x0 = e.clientX; y0 = e.clientY; dx = 0; horiz = false; });
+  pill.addEventListener('pointermove', e => {
+    if (x0 === null) return;
+    const mx = e.clientX - x0, my = e.clientY - y0;
+    if (!horiz && Math.abs(mx) > 8 && Math.abs(mx) > Math.abs(my)) { horiz = true; pill.classList.add('drag'); pill.setPointerCapture(e.pointerId); }
+    if (horiz) { dx = mx; pill.style.transform = `translateX(${dx}px)`; }
+  });
+  pill.addEventListener('pointerup', () => { if (x0 !== null && !horiz) nudge(); release(); });
+  pill.addEventListener('pointercancel', release);
+  pill.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); fling(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); fling(-1); }
+  });
+}
+
+render();
+show(cur, mode, false);
+addEventListener('resize', count);
+}
+</script>
+
+</body>
+</html>
