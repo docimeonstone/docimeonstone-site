@@ -197,6 +197,17 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .ci span{color:var(--muted);font-size:13px}
 .ci a{color:var(--ink)}
 .soc{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:20px 0 0;padding:0}.soc a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;color:var(--ink);transition:color .2s,border-color .2s}.soc a:hover,.soc a:focus-visible{color:var(--bronze);border-color:var(--bronze)}.soc.sm{margin:0;gap:2px}.soc.sm a{border:0;width:36px;height:36px;color:var(--muted)}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:18px;list-style:none;margin:0;padding:0}
+.dcard{background:var(--bg2);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.dcard img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;position:static}
+.dmeta{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.dmeta b{font-weight:600;line-height:1.3}
+.dmeta span{font-size:13px;color:var(--muted)}
+.dmeta .lux{align-self:flex-start;font-size:11px;letter-spacing:.08em;color:var(--bronze);border:1px solid var(--bronze);border-radius:999px;padding:2px 10px}
+.dq{margin-top:auto;padding-top:10px;display:flex;gap:10px;flex-wrap:wrap}
+.dq a{font-size:14px;color:var(--ink);text-decoration:none;border:1px solid var(--bronze);border-radius:999px;padding:8px 14px;min-height:40px;display:inline-flex;align-items:center}
+.dq a.p{background:var(--bronze);color:#161513;border-color:var(--bronze)}
+.dnote{font-size:13px;color:var(--muted);margin-top:18px}
 .foot{max-width:1280px;margin:0 auto;padding:28px 16px calc(28px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
 .foot a{color:var(--muted)}
 </style>
@@ -209,7 +220,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
     <a class="brand" href="#top" aria-label="Docimeon Stone, home"><img src="img/coin.png" alt="" width="38" height="38"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 734 124" class="wm" role="img" aria-label="Docimeon" style="color:#F3EFE8"><g ><g transform="translate(0 0)"><path d="M0 0 V100 M0 0 H20 C74 0 74 100 20 100 H0" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="0" r="6.2" fill="#F3EFE8"/><circle cx="0" cy="100" r="6.2" fill="#F3EFE8"/></g><g transform="translate(92 0)"><path d="M36 0 C 76 0, 76 100, 36 100 C -4 100, -4 0, 36 0 Z" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(194 0)"><path d="M66 16 C 54 -2, 8 -4, 4 50 C 8 104, 54 102, 66 84" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="66" cy="16" r="6.2" fill="#F3EFE8"/><circle cx="66" cy="84" r="6.2" fill="#F3EFE8"/></g><g transform="translate(292 0)"><path d="M8 0 V100" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="0" r="6.2" fill="#F3EFE8"/><circle cx="8" cy="100" r="6.2" fill="#F3EFE8"/></g><g transform="translate(338 0)"><path d="M0 100 L12 0 L39 64 L66 0 L78 100" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="100" r="6.2" fill="#F3EFE8"/><circle cx="78" cy="100" r="6.2" fill="#F3EFE8"/></g><g transform="translate(446 0)"><path d="M66 16 C 54 -2, 8 -4, 4 50 C 8 104, 54 102, 66 84 M5 50 H50" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="66" cy="16" r="6.2" fill="#F3EFE8"/><circle cx="66" cy="84" r="6.2" fill="#F3EFE8"/><circle cx="50" cy="50" r="6.2" fill="#F3EFE8"/></g><g transform="translate(544 0)"><path d="M36 0 C 76 0, 76 100, 36 100 C -4 100, -4 0, 36 0 Z" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(646 0)"><path d="M0 100 V0 L64 100 V0" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="100" r="6.2" fill="#F3EFE8"/><circle cx="64" cy="0" r="6.2" fill="#F3EFE8"/></g></g></svg><small>Stone · İscehisar</small></span></a>
     <button type="button" class="mbtn" id="mbtn" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav class="menu" id="menu" aria-label="Main">
-      <a href="#stones">Stones</a><a href="#projects">Projects</a><a href="#production">Production</a><a href="#story">Our story</a><a href="#mosaics">Mosaics</a><a href="#contact">Contact</a><a class="shop" href="https://docimeonhome.com">Shop</a>
+      <a href="#stones">Stones</a><a href="#projects">Projects</a><a href="#designs">2027 Designs</a><a href="#production">Production</a><a href="#story">Our story</a><a href="#mosaics">Mosaics</a><a href="#contact">Contact</a><a class="shop" href="https://docimeonhome.com">Shop</a>
     </nav>
   </div>
 </header>
@@ -266,6 +277,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
     <p>From construction to completion. Each panel set follows one site: rough works, stone installation and the finished space.</p>
     <div class="cats" id="bcats" role="tablist" aria-label="Project categories"></div>
     <ul class="bgrid" id="bgrid"></ul>
+  </section>
+  <section class="book sect" id="designs" aria-labelledby="desT">
+    <p class="eyebrow">2027 design collection</p>
+    <h2 id="desT">Designed for your project</h2>
+    <p>New pieces for hotels, restaurants, spas and residences, made to order in any stone and size in our İscehisar workshop. Send us your drawings and quantities for a quotation.</p>
+    <ul class="dgrid" id="dgrid"></ul>
+    <p class="dnote">Design visualisations. Every piece is made to order; finishes and dimensions are confirmed in the quotation.</p>
   </section>
   <section class="book sect" id="production" aria-labelledby="prodT">
     <p class="eyebrow">Workshop</p>
@@ -414,6 +432,8 @@ const PROD = [
  ['img/prod-fluted-mockup.webp','Fluted Profile Mock-Ups'],
  ['img/prod-sinks.webp','Carved Basins and Fluted Sinks'],
 ];
+const DES = [["img/d27-61.webp", "Fluted Diamond hotel reception desk", "Travertine, Calacatta Gold", 0], ["img/d27-56.webp", "Backlit fluted onyx bar counter", "Honey onyx, Nero Marquina", 1], ["img/d27-57.webp", "Ripple relief feature wall and bench", "White marble", 0], ["img/d27-47.webp", "Four-profile fluted wall with Diamond console", "Limestone", 0], ["img/d27-55.webp", "Convex fluted bathtub", "Travertine", 0], ["img/d27-14.webp", "Hotel double vanity", "Natural stone", 0], ["img/d27-51.webp", "Square fluted vanity with Diamond basin", "Calacatta Viola", 0], ["img/d27-60.webp", "Fluted farmhouse kitchen sink", "Travertine", 0], ["img/d27-32.webp", "Modern wall fountain", "Travertine", 0], ["img/d27-28.webp", "Modern hammam kurna set", "Marble", 0], ["img/d27-13.webp", "Café bistro tables", "Marble", 0], ["img/d27-16.webp", "Restaurant table with fluted base", "Marble", 0], ["img/d27-15.webp", "Buffet display risers", "Marble", 0], ["img/d27-36.webp", "Backlit onyx headboard", "Onyx", 1], ["img/d27-10.webp", "Onyx Diamond pendant light", "Onyx", 1], ["img/d27-52.webp", "Surface library: fluted, raked, split-face", "All stones", 0]];
+$('dgrid').innerHTML = DES.map(([src,t,st,lux]) => { const sub = encodeURIComponent('Quotation request: '+t); const wa = encodeURIComponent('Hello Docimeon Stone, I would like a quotation for: '+t); return `<li class="dcard"><img src="${src}" alt="${esc(t)}" loading="lazy" decoding="async" width="900" height="1125"><div class="dmeta">${lux?'<span class="lux">LUXURY</span>':''}<b>${esc(t)}</b><span>${esc(st)}</span><div class="dq"><a class="p" href="mailto:info@docimeonstone.com?subject=${sub}">Request a quote</a><a href="https://wa.me/905326599619?text=${wa}" target="_blank" rel="noopener">WhatsApp</a></div></div></li>`; }).join('');
 $('pgrid').innerHTML = PROD.map(([src, t]) => `<li class="bcard"><div class="frame"><img src="${src}" alt="${esc(t)}" loading="lazy" decoding="async"></div><div class="bmeta"><b>${esc(t)}</b></div></li>`).join('');
 $('mgrid').innerHTML = Array.from({length:96},(_, i) => `<li><div class="mtile" role="img" aria-label="Natural stone mosaic pattern" style="background-position:${(i % 12) / 11 * 100}% ${Math.floor(i / 12) / 7 * 100}%"></div></li>`).join('');
 const mb = document.getElementById('mbtn'), mn = document.getElementById('menu');
