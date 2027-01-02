@@ -1,539 +1,179 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Docimeon Stone: natural marble, travertine, limestone and onyx from İscehisar, Afyonkarahisar. Quarry, production and installation for hotels, villas, mosques and residences.">
-<link rel="icon" href="img/coin.png">
-<link rel="canonical" href="https://docimeonstone.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Docimeon Stone">
-<meta property="og:title" content="Docimeon Stone — Natural Stone from İscehisar">
-<meta property="og:description" content="Natural marble, travertine, limestone and onyx from İscehisar, Afyonkarahisar. Quarry, production and installation.">
-<meta property="og:url" content="https://docimeonstone.com/">
-<meta property="og:image" content="https://docimeonstone.com/img/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://docimeonstone.com/img/og.jpg">
-<title>Docimeon Stone</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-/* VOICE everyday showroom, calm and premium
-   IDEA a slab rack: each stone is a polished capsule you pull one way or the other
-   PICTURE the stack of stone capsules itself, textures edge to edge
-   COLOUR night #161513 ground, ivory ink, bronze #B08D57 for projects, stone-grey #8F8A82 for slabs
-   TYPE Cinzel display + Inter text
-   LAYOUT laptop: filters + stack left, sticky viewer right; phone: stack full width, viewer opens as a sheet */
-:root{color-scheme:dark;--bg:#161513;--bg2:#1F1D1A;--ink:#F3EFE8;--muted:#A39C90;--line:#34302B;--bronze:#B08D57;--slab:#8F8A82}
-*{box-sizing:border-box;min-width:0}
-html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1240px;margin:0 auto;display:grid;gap:clamp(24px,4vw,56px)}
-@media(min-width:900px){.wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:start}}
-h1,.h1{font-family:Cinzel,serif;font-weight:600;font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.01em;margin:0}
-.lede{color:var(--muted);margin:12px 0 0;max-width:46ch}
-.tools{display:grid;gap:12px;margin:22px 0 6px}
-.search{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:11px 18px}
-.search:focus{outline:2px solid var(--bronze);outline-offset:1px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-#mats .chip{font-weight:600}
-@media(max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-4px;padding:2px 4px}.chips::-webkit-scrollbar{display:none}.chip{flex:none}}
-.meta{align-items:center}
-.seg{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
-.seg button{border:0;background:none;color:var(--muted);font:inherit;font-size:13px;padding:6px 12px;border-radius:999px;cursor:pointer;min-height:32px}
-.seg button[aria-pressed=true]{background:var(--ink);color:#161513}
-.chip{display:flex;align-items:center;gap:7px;border:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:14px;padding:7px 12px;border-radius:999px;cursor:pointer;min-height:36px}
-.chip i{width:12px;height:12px;border-radius:50%;border:1px solid rgba(255,255,255,.25);display:block}
-.chip[aria-pressed=true]{border-color:var(--bronze);background:rgba(176,141,87,.16)}
-.meta{display:flex;justify-content:space-between;gap:12px;margin:10px 0 12px;font-size:14px;color:var(--muted)}
-.legend{display:flex;gap:16px;font-weight:500}
-.legend .l{color:var(--slab)}.legend .r{color:var(--bronze)}
-.group{font-family:Cinzel,serif;font-size:15px;color:var(--bronze);margin:18px 0 10px;letter-spacing:.03em}
-.stack{display:grid;gap:12px;margin:0;padding:0;list-style:none}
-.row{position:relative;height:clamp(68px,8vw,84px);border-radius:999px;overflow:hidden;background:var(--bg2)}
-.under{position:absolute;inset:0;display:flex;justify-content:space-between;align-items:center;padding:0 24px;font-size:14px;font-weight:600}
-.under .p{color:var(--bronze)}.under .s{color:var(--slab)}
-.pill{position:absolute;inset:0;border:0;padding:0;border-radius:999px;cursor:grab;touch-action:pan-y;background:#2a2723;overflow:hidden;box-shadow:inset 0 -10px 18px rgba(0,0,0,.28);transition:transform .35s cubic-bezier(.2,.8,.2,1);display:flex;align-items:center;justify-content:flex-end;padding-right:10px;font:inherit;color:inherit;user-select:none;-webkit-user-select:none}
-.pill img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
-.pill::after{content:"";position:absolute;inset:0;border-radius:999px;box-shadow:inset 0 -10px 18px rgba(0,0,0,.28),inset 0 6px 10px rgba(255,255,255,.18);pointer-events:none}
-.pill:active{cursor:grabbing}
-.pill.drag{transition:none}
-.pill:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}
-.name{position:relative;z-index:1;background:rgba(18,17,15,.84);color:var(--ink);border-radius:999px;padding:7px 14px;font-family:Cinzel,serif;font-size:13px;font-weight:600;letter-spacing:.03em;white-space:nowrap;max-width:calc(100% - 20px);overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;gap:8px}
-.name b{width:7px;height:7px;border-radius:50%;background:var(--bronze);flex:none}
-.name b.ai{background:transparent;border:1px solid var(--muted)}
-.row.sel .name{background:var(--bronze);color:#161513}
-.row.sel .name b{background:#161513}
-.note{color:var(--muted);font-size:13px;margin:16px 0 0}
-.hint{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;margin:18px 0 4px;padding:10px 14px;background:rgba(22,21,19,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:999px}
-.hint .side{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;white-space:nowrap}
-.hint .side.l{color:var(--slab)}.hint .side.r{color:var(--bronze)}
-.hint svg{flex:none}
-.track{position:relative;height:30px;border-radius:999px;background:repeating-linear-gradient(90deg,var(--line) 0 2px,transparent 2px 10px);background-size:100% 2px;background-position:center;background-repeat:no-repeat}
-.thumb{position:absolute;left:50%;top:0;width:58%;height:30px;margin-left:-29%;border-radius:999px;background:linear-gradient(100deg,#e9e4dc,#cfc6b8 40%,#f3efe8 55%,#bdb3a4);box-shadow:inset 0 -4px 6px rgba(0,0,0,.25),0 2px 8px rgba(0,0,0,.4);animation:sway 3.2s cubic-bezier(.45,0,.2,1) infinite}
-.thumb::after{content:"";position:absolute;left:50%;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:rgba(22,21,19,.75);box-shadow:0 0 0 4px rgba(176,141,87,.35)}
-@keyframes sway{0%,100%{transform:translateX(0)}25%{transform:translateX(-34%)}35%{transform:translateX(-34%)}60%{transform:translateX(34%)}70%{transform:translateX(34%)}}
-.code{font-family:Inter,sans-serif;font-size:11px;font-weight:600;letter-spacing:.06em;color:var(--muted)}
-.row.sel .code{color:#3a2f20}
-.tag{font-family:Inter,sans-serif;font-size:10px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--bronze);border:1px solid rgba(176,141,87,.5);border-radius:999px;padding:1px 6px}
-.group{display:flex;align-items:baseline;gap:10px}
-.group span{font-family:Inter,sans-serif;font-size:13px;color:var(--muted);letter-spacing:0}
-@media(prefers-reduced-motion:reduce){.thumb{animation:none}}
-.empty-list{color:var(--muted);padding:24px 0}
-.viewer{background:var(--bg2);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
-@media(min-width:900px){.viewer{position:sticky;top:24px;height:min(640px,calc(100svh - 48px))}.close{display:none}}
-@media(max-width:899px){.viewer{position:fixed;inset:0;z-index:20;border-radius:0;border:0;transform:translateY(100%);transition:transform .35s cubic-bezier(.2,.8,.2,1);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}.viewer.open{transform:none}}
-.vh{display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
-.vh h2{font-family:Cinzel,serif;font-size:22px;font-weight:600;margin:0;flex:1;line-height:1.15;min-width:8em}
-.tabs{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
-.tabs button{border:0;background:none;color:var(--muted);font:inherit;font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;cursor:pointer;min-height:36px}
-.tabs button[aria-pressed=true][data-m=slabs]{background:var(--slab);color:#161513}
-.tabs button[aria-pressed=true][data-m=projects]{background:var(--bronze);color:#161513}
-.tabs button[aria-pressed=true][data-m=rep]{background:#6E4A63;color:#F3EFE8}
-.close{border:1px solid var(--line);background:none;color:var(--ink);width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer}
-.car{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;min-height:300px}
-.car::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;scroll-snap-align:center;position:relative;margin:0}
-.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.slide.fit{display:grid;place-items:center;padding:20px 20px 64px;background:radial-gradient(120% 90% at 50% 40%,#211f1b,#141311)}
-.frame{background:#1c1a17;border:1px solid rgba(176,141,87,.5);border-radius:10px;padding:10px;box-shadow:0 18px 40px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.03);width:100%}
-.frame img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 0 0 1px rgba(0,0,0,.6)}
-.slide.fit .frame img{position:static;inset:auto}
-.stages{display:flex;margin-top:8px;border-top:1px solid rgba(176,141,87,.25);padding-top:8px}
-.stages span{flex:1;font-size:12px;letter-spacing:.03em;color:var(--muted);padding-left:4px}
-.stages span+span{border-left:1px solid rgba(176,141,87,.2);padding-left:10px}
-.book{max-width:1280px;margin:56px auto 0;padding:0 16px 64px}
-.book h2{font-family:Cinzel,serif;font-size:clamp(24px,3vw,32px);font-weight:600;margin:0 0 6px}
-.book>p{color:var(--muted);margin:0 0 24px;max-width:60ch}
-.cats{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
-.cats button{font:inherit;font-size:13px;letter-spacing:.02em;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:inherit;cursor:pointer}
-.cats button[aria-selected="true"]{background:#b08a5a;border-color:#b08a5a;color:#14110e}
-.cats button span{opacity:.6;margin-left:6px}
-.bcard[hidden]{display:none}
-.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:20px;list-style:none;margin:0;padding:0}
-.bcard{background:var(--bg2);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.bcard{padding:14px}
-.gstrip{display:flex;gap:6px;overflow-x:auto;margin-top:10px;padding-bottom:4px;scrollbar-width:thin}
-.gstrip button{flex:0 0 auto;width:84px;height:60px;padding:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#000;cursor:pointer}
-.gstrip button{background-repeat:no-repeat}
-.gcount{font-size:12px;opacity:.7;margin-top:8px}
-#lb{position:fixed;inset:0;z-index:999;background:rgba(10,9,8,.94);display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:16px}
-#lb.on{display:flex}
-#lb .lbimg{width:min(1040px,92vw,calc(74vh*520/380));aspect-ratio:520/380;background-repeat:no-repeat;border:8px solid #f3efe8;box-shadow:0 20px 60px rgba(0,0,0,.6)}
-#lb .lbt{color:#e9e2d6;font-size:14px;text-align:center}
-#lb button{background:none;border:1px solid #8a7a62;color:#e9e2d6;border-radius:999px;width:44px;height:44px;font-size:20px;cursor:pointer}
-#lb .lbnav{display:flex;gap:16px;align-items:center}
-.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;list-style:none;margin:0;padding:0}
-.mgrid li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
-.mgrid .mtile{width:100%;aspect-ratio:1;background-image:url('img/mosaics.webp');background-size:1200% 800%;background-repeat:no-repeat}
-.bmeta{padding:12px 4px 2px;display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
-.bcard b{font-weight:600}
-.bmeta span{font-size:13px;color:var(--muted)}
-.bmeta span.tbc{color:var(--bronze)}
-.slide figcaption{position:absolute;left:14px;bottom:14px;background:rgba(18,17,15,.82);padding:6px 12px;border-radius:999px;font-size:13px}
-.empty{flex:1;display:grid;place-items:center;text-align:center;padding:32px;color:var(--muted)}
-.empty b{display:block;color:var(--ink);font-weight:600;margin-bottom:6px}
-.vf{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
-.nav{display:flex;gap:8px}
-.nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font-size:18px;cursor:pointer}
-.nav button:disabled{opacity:.35;cursor:default}
-@media(prefers-reduced-motion:reduce){.pill,.viewer{transition:none}}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Docimeon Stone — natural stone from Afyon</title><link rel="icon" href="img/coin.png"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Inter:wght@400;500&display=swap" rel="stylesheet"><style>:root{--bg:#171614;--bg2:#201e1b;--bg3:#2a2723;--ink:#EEE9E1;--mut:#9A948A;--line:#34302b;--br:#B08D57;--br2:#c9a56d}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+a{color:inherit}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--br2);outline-offset:2px}
+.w{max-width:1240px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:20;background:rgba(23,22,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:24px;height:68px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:Cinzel,serif;font-size:19px;letter-spacing:.08em}.logo img{width:36px;height:36px}
+nav{margin-left:auto}nav a{margin-left:22px;text-decoration:none;font-size:15px;color:#ddd5c8}nav a:hover{color:var(--br2)}
+.tools{display:flex;align-items:center;gap:10px}
+.ico{background:none;border:1px solid var(--line);width:40px;height:40px;border-radius:2px;cursor:pointer;display:grid;place-items:center}.ico svg{width:18px;fill:none;stroke:currentColor;stroke-width:2}
+.qbtn{text-decoration:none;font-size:14px;border:1px solid var(--br);padding:9px 12px;border-radius:2px;color:var(--br2);white-space:nowrap}.qbtn b{display:inline-block;min-width:20px;text-align:center;background:var(--br);color:#171614;border-radius:10px;margin-left:6px;font-size:12px;padding:0 5px}
+.hero{min-height:82vh;background:linear-gradient(180deg,rgba(23,22,20,.25),rgba(23,22,20,.25) 35%,rgba(23,22,20,.96)),url(img/hero.webp) center 40%/cover;display:flex;align-items:flex-end;padding:120px 0 48px}
+h1{font-family:Cinzel,serif;font-weight:500;font-size:clamp(34px,5vw,64px);line-height:1.05;margin:0 0 16px;max-width:15ch}
+.hero p{max-width:54ch;color:#ddd5c8;font-size:18px;margin:0 0 26px}
+.finder{display:flex;gap:10px;align-items:flex-end;background:rgba(23,22,20,.78);border:1px solid var(--line);padding:14px;max-width:980px;flex-wrap:wrap}
+.finder label{display:flex;flex-direction:column;gap:4px;min-width:170px}.finder .grow{flex:1}
+label span{font-size:13px;color:var(--mut)}
+select,input,textarea{background:var(--bg2);border:1px solid #433e37;border-radius:2px;padding:11px 12px;width:100%}
+.facts{display:flex;gap:28px;margin-top:18px;color:#cfc7ba;font-size:14px;flex-wrap:wrap}.facts b{color:var(--ink);font-weight:500}
+.btn{display:inline-block;padding:12px 22px;border-radius:2px;text-decoration:none;font-weight:500;font-size:15px;cursor:pointer;border:1px solid transparent}
+.btn.p{background:var(--br);color:#171614}.btn.p:hover{background:var(--br2)}.btn.s{border-color:#6f675c;background:none}.btn.s:hover{border-color:var(--br2)}
+section{padding:88px 0}
+h2{font-family:Cinzel,serif;font-weight:500;font-size:clamp(28px,3vw,40px);margin:0 0 10px}
+.lead{color:var(--mut);max-width:62ch;margin:0 0 30px}
+.rack{display:flex;gap:6px;height:300px}
+.slab{flex:1;position:relative;overflow:hidden;border:0;padding:0;border-radius:2px;cursor:pointer;transition:flex .45s ease;background:#000;text-align:left}
+.slab img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .3s}
+.slab span{position:absolute;left:12px;bottom:12px;right:8px;font-size:14px;line-height:1.3;text-shadow:0 1px 6px rgba(0,0,0,.8)}.slab small{display:block;opacity:.85}
+.slab:hover{flex:2}.slab.on{flex:2.4;box-shadow:inset 0 0 0 3px var(--br)}.rack.sel .slab:not(.on) img{opacity:.45}
+.filters{display:flex;gap:16px;align-items:center;margin:22px 0 8px;flex-wrap:wrap}.filters .search{max-width:320px;margin-left:auto}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{background:none;border:1px solid #433e37;border-radius:20px;padding:6px 14px;font-size:14px;cursor:pointer;color:#d8d0c3}.chip i{font-style:normal;color:var(--mut);font-size:12px;margin-left:2px}.chip.on{background:var(--ink);color:#171614;border-color:var(--ink)}.chip.on i{color:#5a544c}
+.rescount{color:var(--mut);font-size:14px;margin:10px 0 14px}
+.sgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.sc{background:var(--bg2);border-radius:2px;overflow:hidden;position:relative}
+.sc button.open{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;text-align:left}
+.sc img{width:100%;aspect-ratio:1;object-fit:cover}.sc .t{padding:8px 10px 10px;font-size:14px;line-height:1.35}.sc .t small{display:block;color:var(--mut);font-size:12px}
+.sc .pl{position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:50%;border:0;background:rgba(23,22,20,.8);color:var(--ink);font-size:18px;line-height:1;cursor:pointer}.sc .pl.on{background:var(--br);color:#171614}
+.ai{position:absolute;top:8px;left:8px;font-size:10px;letter-spacing:.04em;background:rgba(23,22,20,.75);padding:2px 6px;border-radius:2px;color:#e8e0d2}
+.center{text-align:center;margin-top:26px}.note{font-size:13px;color:var(--mut);margin-top:16px}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:24px}
+.pg button{padding:0;border:0;background:none;text-align:left;cursor:pointer}.pg img{aspect-ratio:520/380;object-fit:cover;width:100%;transition:filter .3s}.pg button:hover img{filter:brightness(1.1)}
+.pg b{font-weight:500;display:block;margin-top:10px}.pg span{color:var(--mut);font-size:14px;display:block}.pg em{font-style:normal;font-size:12px;color:var(--br2)}
+.dg{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.dcard{position:relative}.dg img{aspect-ratio:4/5;object-fit:cover;width:100%}.dg p{margin:10px 0 6px;font-size:15px}
+.add{background:none;border:0;color:var(--br2);padding:0;cursor:pointer;font-size:14px;border-bottom:1px solid var(--br)}.add.on{color:var(--mut);border-color:var(--mut)}
+.ws{display:grid;grid-template-columns:1fr 1.4fr;gap:56px;align-items:center}.steps{margin:0;padding-left:20px;color:#d8d0c3}.steps li{margin:6px 0}
+.ws .pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ws .pics img{width:100%;aspect-ratio:1;object-fit:cover}.ws .pics img:first-child{grid-column:span 2;aspect-ratio:16/9}
+.quote{background:var(--bg2)}.qg{display:grid;grid-template-columns:1fr 1.3fr;gap:56px}
+form label{display:flex;flex-direction:column;gap:4px;margin-bottom:14px}.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.chk{flex-direction:row!important;align-items:center;gap:10px!important}.chk input{width:auto}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}.ok{color:#a9c98f}
+.qlist{margin:0 0 28px}.qlist h4{margin:0 0 8px;font-weight:500;font-size:15px}.qi{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:14px}.qi img{width:40px;height:40px;object-fit:cover}.qi small{color:var(--mut)}.qi button{margin-left:auto;background:none;border:0;color:var(--mut);cursor:pointer;font-size:18px}
+.qempty{color:var(--mut);font-size:14px;border:1px dashed #433e37;padding:14px}
+.ci{border-top:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:110px 1fr;gap:10px;font-size:15px}.ci span{color:var(--mut)}
+footer{padding:28px 0;color:var(--mut);font-size:13px}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}footer a{margin-right:16px;text-decoration:none}
+.wa{position:fixed;right:20px;bottom:20px;width:54px;height:54px;border-radius:50%;background:#25D366;display:grid;place-items:center;z-index:30;box-shadow:0 4px 14px rgba(0,0,0,.4)}.wa svg{width:28px;fill:#fff}
+.modal{position:fixed;inset:0;background:rgba(10,10,9,.82);z-index:50;display:grid;place-items:center;padding:20px}.modal[hidden]{display:none}
+.mbox{background:var(--bg2);max-width:920px;width:100%;max-height:92vh;overflow:auto;position:relative;display:grid;grid-template-columns:1.1fr 1fr}
+.mbox.wide{display:block;max-width:1100px}.mbox.wide img{width:100%;max-height:70vh;object-fit:contain;background:#000}.pcap{padding:16px 22px 20px}.pcap h3{margin:0;font-weight:500}.pcap p{color:var(--mut);margin:4px 0 12px}.nav2{display:flex;gap:10px}
+.mimg{position:relative}.mimg img{width:100%;height:100%;min-height:360px;object-fit:cover}
+.mtxt{padding:28px}.mtxt h3{font-family:Cinzel,serif;font-weight:500;font-size:26px;margin:0 0 6px}.code{color:var(--br2);margin:0;font-size:14px}.meta{color:var(--mut);margin:0 0 18px}
+.thumbs{display:flex;gap:8px;margin-bottom:20px}.thumbs img{width:64px;height:64px;object-fit:cover;cursor:pointer;border:2px solid transparent}.thumbs img.on{border-color:var(--br)}
+.x{position:absolute;top:8px;right:10px;z-index:2;background:rgba(23,22,20,.8);border:0;width:36px;height:36px;font-size:22px;cursor:pointer;border-radius:50%}
+.mbox.search{display:block;max-width:640px;padding:20px;align-self:start;margin-top:8vh}.search input{font-size:18px;padding:14px}
+#gsRes button{display:flex;gap:12px;align-items:center;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:8px 4px;cursor:pointer;text-align:left}#gsRes img{width:44px;height:44px;object-fit:cover}#gsRes small{color:var(--mut);display:block}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#171614;padding:10px 18px;border-radius:2px;z-index:60;font-size:14px}
+@media(max-width:980px){.sgrid{grid-template-columns:repeat(4,1fr)}nav{display:none}}
+@media(max-width:700px){.rack{height:auto;display:grid;grid-template-columns:repeat(4,1fr)}.slab{aspect-ratio:1/1.3}.slab:hover,.slab.on{flex:1}.sgrid{grid-template-columns:repeat(2,1fr)}.pg,.dg{grid-template-columns:1fr 1fr}.ws,.qg,.mbox,.row2{grid-template-columns:1fr}.finder label{min-width:100%}.filters .search{max-width:none;margin:0}section{padding:60px 0}.qbtn{font-size:13px;padding:8px}.logo{font-size:16px}.mimg img{min-height:240px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+footer span{display:flex;flex-wrap:wrap;gap:8px 0}.facts span{min-width:0}
+</style></head><body>
+<header id="top"><div class="w bar"><a class="logo" href="#top"><img src="img/coin.png" alt="">DOCIMEON</a>
+<nav><a href="#stones">Stones</a><a href="#projects">Projects</a><a href="#designs">2027 designs</a><a href="#workshop">Workshop</a><a href="#quote">Quote</a></nav>
+<div class="tools"><button class="ico" id="openSearch" aria-label="Search stones"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+<a class="qbtn" href="#quote">Quote list <b id="qcount">0</b></a></div></div></header>
 
-.story{position:relative;max-width:1280px;margin:64px auto 0;padding:clamp(28px,5vw,64px) clamp(16px,4vw,56px);border-radius:18px;overflow:hidden;color:#2b2016;background:radial-gradient(120% 90% at 20% 10%,#f3e6cc 0%,#e7d3ad 55%,#cdb38a 100%)}
-.story::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(80,55,30,.035) 0 1px,transparent 1px 3px),radial-gradient(140% 100% at 50% 50%,transparent 55%,rgba(60,38,18,.35) 100%);pointer-events:none}
-.story-in{position:relative;display:grid;gap:clamp(24px,4vw,56px);align-items:center}
-@media(min-width:900px){.story-in{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
-.photos{position:relative;min-height:260px}
-.polaroid{background:#f8f1e3;padding:10px 10px 34px;box-shadow:0 14px 30px rgba(50,30,10,.35);border-radius:3px}
-.polaroid img{display:block;width:100%;height:auto;filter:contrast(1.02)}
-.polaroid span{display:block;font-family:Cinzel,serif;font-size:13px;color:#6b5236;margin-top:8px;letter-spacing:.04em}
-.p1{transform:rotate(-1.6deg);width:100%}
-.p2{position:absolute;right:-22px;bottom:-48px;width:clamp(110px,22%,170px);transform:rotate(3deg)}
-@media(max-width:600px){.p2{display:none}}
-.story h2{font-family:Cinzel,serif;font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin:0 0 14px;color:#2b2016}
-.story .kick{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#7a5a36;margin:0 0 10px}
-.story p{margin:0 0 14px;max-width:52ch;color:#3a2c1e}
-.story .sig{font-family:Cinzel,serif;font-size:15px;color:#6b5236;border-top:1px solid rgba(107,82,54,.35);padding-top:14px;margin-top:20px}
+<div class="hero"><div class="w"><h1>Natural stone from the hills of ancient Dokimeion</h1>
+<p>Marble, travertine, limestone and onyx, quarried in Afyon and cut in our İscehisar workshop for hotels, villas, mosques and homes in Türkiye and abroad.</p>
+<form class="finder" id="heroFinder"><label><span>Stone type</span><select id="hfType"><option value="">Any type</option><option>Marble</option><option>Travertine</option><option>Beige Marble</option><option>Onyx</option><option>Quartzite</option><option>Granite</option><option>Dolomite</option><option>Agate</option><option>Limestone</option><option>Basalt</option></select></label>
+<label><span>Colour</span><select id="hfCol"><option value="">Any colour</option><option value="1">Beige &amp; gold</option><option value="3">Red &amp; pink</option><option value="4">Violet</option><option value="5">Blue</option><option value="6">Green</option><option value="7">Grey</option><option value="8">Brown</option><option value="9">White &amp; black</option></select></label>
+<label class="grow"><span>Name or code</span><input id="hfQ" placeholder="e.g. Calacatta, DS 9023"></label><button class="btn p">Show stones</button></form>
+<div class="facts"><span><b>213</b> stones</span><span><b>54</b> projects</span><span>Samples and quotation within 2 working days</span></div></div></div>
 
-.top{position:sticky;top:0;z-index:30;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));background:rgba(18,17,15,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#12110f;z-index:31}
-.top-in{max-width:1280px;margin:0 auto;display:flex;align-items:center;gap:20px;height:64px;position:relative}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);flex:none}
-.brand img{width:38px;height:38px}
-.brand .wm{height:20px;width:auto;display:block}
-.brand small{display:block;font-family:Cinzel,serif;font-size:10px;letter-spacing:.28em;color:var(--bronze);margin-top:4px}
-.menu{display:flex;gap:4px;margin-left:auto;align-items:center}
-.menu a{color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:999px}
-.menu a:hover{background:rgba(255,255,255,.06)}
-.menu a.shop{border:1px solid var(--bronze);color:var(--bronze);margin-left:6px}
-.mbtn{display:none;margin-left:auto;background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;font:inherit;font-size:14px;padding:8px 14px;min-height:40px;cursor:pointer}
-@media(max-width:860px){.mbtn{display:block}.menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;background:#12110f;border-bottom:1px solid var(--line);padding:8px max(4vw,16px) 16px}.menu.open{display:flex}.menu a{padding:12px 4px;border-radius:0;border-bottom:1px solid var(--line)}.menu a.shop{margin:12px 0 0;text-align:center;border-radius:999px}}
-.hero{position:relative;min-height:min(86svh,780px);display:grid;align-items:end;background:#0d0c0b url('img/hero.webp') center 40%/cover no-repeat;padding:clamp(28px,5vw,64px) max(5vw,16px,env(safe-area-inset-left,0px)) clamp(28px,4vw,48px)}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,12,11,.15) 0%,rgba(13,12,11,.25) 40%,rgba(13,12,11,.88) 100%),linear-gradient(90deg,rgba(13,12,11,.6) 0%,transparent 60%)}
-.hero-in{position:relative;max-width:1280px;width:100%;margin:0 auto;display:grid;gap:28px}
-.hero h1{font-size:clamp(36px,5.6vw,68px);max-width:15ch;line-height:1.04;text-wrap:balance}
-.hero p{max-width:52ch;font-size:clamp(16px,1.5vw,18px);color:#E6DFD3;margin:0}
-.ctas{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:13px 22px;border-radius:999px;min-height:48px}
-.btn.p{background:var(--bronze);color:#14110e}
-.btn.s{border:1px solid rgba(243,239,232,.5);color:var(--ink);background:rgba(18,17,15,.35)}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:1px;background:rgba(243,239,232,.18);border:1px solid rgba(243,239,232,.18);border-radius:14px;overflow:hidden;max-width:820px}
-.figs div{background:rgba(18,17,15,.72);padding:14px 18px}
-.figs b{display:block;font-family:Cinzel,serif;font-size:clamp(24px,2.6vw,32px);font-weight:600;color:var(--ink);line-height:1.1}
-.figs span{font-size:13px;color:#C9C1B4}
-.sect{scroll-margin-top:80px}
-.hero .where{font-size:14px;color:#D8D0C3;margin:-12px 0 0;letter-spacing:.01em}
-.eyebrow{font-family:Cinzel,serif;font-size:14px;color:var(--bronze);margin:0 0 8px;letter-spacing:.06em}
-.contact{max-width:1280px;margin:64px auto 0;padding:0 16px 24px}
-.contact-in{display:grid;gap:24px;background:linear-gradient(135deg,#221f1b,#1a1815);border:1px solid var(--line);border-radius:18px;padding:clamp(24px,4vw,48px)}
-@media(min-width:900px){.contact-in{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
-.contact h2{font-family:Cinzel,serif;font-size:clamp(26px,3.2vw,38px);margin:0 0 12px;line-height:1.1}
-.contact p{color:var(--muted);margin:0 0 20px;max-width:46ch}
-.cards{display:grid;gap:12px}
-.ci{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15px}
-.ci span{color:var(--muted);font-size:13px}
-.ci a{color:var(--ink)}
-.soc{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:20px 0 0;padding:0}.soc a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;color:var(--ink);transition:color .2s,border-color .2s}.soc a:hover,.soc a:focus-visible{color:var(--bronze);border-color:var(--bronze)}.soc.sm{margin:0;gap:2px}.soc.sm a{border:0;width:36px;height:36px;color:var(--muted)}
-.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:18px;list-style:none;margin:0;padding:0}
-.dcard{background:var(--bg2);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.dcard img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;position:static}
-.dmeta{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
-.dmeta b{font-weight:600;line-height:1.3}
-.dmeta span{font-size:13px;color:var(--muted)}
-.dmeta .lux{align-self:flex-start;font-size:11px;letter-spacing:.08em;color:var(--bronze);border:1px solid var(--bronze);border-radius:999px;padding:2px 10px}
-.dq{margin-top:auto;padding-top:10px;display:flex;gap:10px;flex-wrap:wrap}
-.dq a{font-size:14px;color:var(--ink);text-decoration:none;border:1px solid var(--bronze);border-radius:999px;padding:8px 14px;min-height:40px;display:inline-flex;align-items:center}
-.dq a.p{background:var(--bronze);color:#161513;border-color:var(--bronze)}
-.dnote{font-size:13px;color:var(--muted);margin-top:18px}
-.foot{max-width:1280px;margin:0 auto;padding:28px 16px calc(28px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
-.foot a{color:var(--muted)}
-</style>
-</head>
-<body>
+<section id="stones"><div class="w"><div class="head"><div><h2>Find your stone</h2><p class="lead">Pick a colour, narrow by type or search by name. Open a stone to see slabs, then add it to your quote list.</p></div></div>
+<div class="rack" id="rack"><button class="slab" data-g="1"><img src="img/ai-214.webp" alt=""><span>Beige &amp; gold<small>41 stones</small></span></button><button class="slab" data-g="3"><img src="img/ai-31.webp" alt=""><span>Red &amp; pink<small>13 stones</small></span></button><button class="slab" data-g="4"><img src="img/ai-02.webp" alt=""><span>Violet<small>2 stones</small></span></button><button class="slab" data-g="5"><img src="img/ai-49.webp" alt=""><span>Blue<small>10 stones</small></span></button><button class="slab" data-g="6"><img src="img/ai-81.webp" alt=""><span>Green<small>15 stones</small></span></button><button class="slab" data-g="7"><img src="img/ai-153.webp" alt=""><span>Grey<small>32 stones</small></span></button><button class="slab" data-g="8"><img src="img/ai-207.webp" alt=""><span>Brown<small>32 stones</small></span></button><button class="slab" data-g="9"><img src="img/ai-21.webp" alt=""><span>White &amp; black<small>68 stones</small></span></button></div>
+<div class="filters"><div class="chips" id="typeChips"><button class="chip on" data-k="">All types</button><button class="chip" data-k="Marble">Marble <i>110</i></button><button class="chip" data-k="Travertine">Travertine <i>24</i></button><button class="chip" data-k="Beige Marble">Beige Marble <i>24</i></button><button class="chip" data-k="Onyx">Onyx <i>20</i></button><button class="chip" data-k="Quartzite">Quartzite <i>8</i></button><button class="chip" data-k="Granite">Granite <i>8</i></button><button class="chip" data-k="Dolomite">Dolomite <i>7</i></button><button class="chip" data-k="Agate">Agate <i>6</i></button><button class="chip" data-k="Limestone">Limestone <i>5</i></button><button class="chip" data-k="Basalt">Basalt <i>1</i></button></div>
+<input class="search" id="stoneQ" type="search" placeholder="Search 213 stones by name or code"></div>
+<p class="rescount" id="rescount"></p><div class="sgrid" id="sgrid"></div>
+<div class="center"><button class="btn s" id="moreStones">Show more stones</button></div>
+<p class="note">Stone swatches marked AI are visualisations of the texture; we send real samples before any order.</p></div></section>
 
+<section id="projects"><div class="w"><div class="head"><div><h2>Projects</h2><p class="lead">54 projects, from site works to the finished space, in Türkiye, Europe, North Africa and the United States.</p></div></div>
+<div class="chips" id="catChips"><button class="chip on" data-c="All">All</button><button class="chip" data-c="Homes &amp; villas">Homes &amp; villas</button><button class="chip" data-c="Hotels &amp; spas">Hotels &amp; spas</button><button class="chip" data-c="Mosques &amp; heritage">Mosques &amp; heritage</button><button class="chip" data-c="Commercial">Commercial</button></div>
+<div class="pg" id="pgrid"></div><div class="center"><button class="btn s" id="moreProj">Show more projects</button></div></div></section>
 
-<header class="top">
-  <div class="top-in">
-    <a class="brand" href="#top" aria-label="Docimeon Stone, home"><img src="img/coin.png" alt="" width="38" height="38"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 734 124" class="wm" role="img" aria-label="Docimeon" style="color:#F3EFE8"><g ><g transform="translate(0 0)"><path d="M0 0 V100 M0 0 H20 C74 0 74 100 20 100 H0" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="0" r="6.2" fill="#F3EFE8"/><circle cx="0" cy="100" r="6.2" fill="#F3EFE8"/></g><g transform="translate(92 0)"><path d="M36 0 C 76 0, 76 100, 36 100 C -4 100, -4 0, 36 0 Z" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(194 0)"><path d="M66 16 C 54 -2, 8 -4, 4 50 C 8 104, 54 102, 66 84" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="66" cy="16" r="6.2" fill="#F3EFE8"/><circle cx="66" cy="84" r="6.2" fill="#F3EFE8"/></g><g transform="translate(292 0)"><path d="M8 0 V100" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="0" r="6.2" fill="#F3EFE8"/><circle cx="8" cy="100" r="6.2" fill="#F3EFE8"/></g><g transform="translate(338 0)"><path d="M0 100 L12 0 L39 64 L66 0 L78 100" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="100" r="6.2" fill="#F3EFE8"/><circle cx="78" cy="100" r="6.2" fill="#F3EFE8"/></g><g transform="translate(446 0)"><path d="M66 16 C 54 -2, 8 -4, 4 50 C 8 104, 54 102, 66 84 M5 50 H50" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="66" cy="16" r="6.2" fill="#F3EFE8"/><circle cx="66" cy="84" r="6.2" fill="#F3EFE8"/><circle cx="50" cy="50" r="6.2" fill="#F3EFE8"/></g><g transform="translate(544 0)"><path d="M36 0 C 76 0, 76 100, 36 100 C -4 100, -4 0, 36 0 Z" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(646 0)"><path d="M0 100 V0 L64 100 V0" fill="none" stroke="#F3EFE8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="100" r="6.2" fill="#F3EFE8"/><circle cx="64" cy="0" r="6.2" fill="#F3EFE8"/></g></g></svg><small>Stone · İscehisar</small></span></a>
-    <button type="button" class="mbtn" id="mbtn" aria-expanded="false" aria-controls="menu">Menu</button>
-    <nav class="menu" id="menu" aria-label="Main">
-      <a href="#stones">Stones</a><a href="#projects">Projects</a><a href="#designs">2027 Designs</a><a href="#production">Production</a><a href="#story">Our story</a><a href="#mosaics">Mosaics</a><a href="#contact">Contact</a><a class="shop" href="https://docimeonhome.com">Shop</a>
-    </nav>
-  </div>
-</header>
-<section class="hero" id="top" aria-labelledby="heroT">
-  <div class="hero-in">
-    <div>
-      <p class="eyebrow">Docimeon Stone</p>
-      <h1 id="heroT">Natural stone from the hills of ancient Dokimeion</h1>
-    </div>
-    <p>Marble, travertine, limestone and onyx, cut and finished in our own workshop in İscehisar and installed in hotels, villas, mosques and residences in Türkiye and abroad.</p>
-    <div class="ctas"><a class="btn p" href="#stones">Explore our stones</a><a class="btn s" href="#projects">See the projects</a></div>
-    <div class="figs"><div><b id="fStones">213</b><span>stones in the catalogue</span></div><div><b id="fProj">54</b><span>projects with photos</span></div><div><b>7</b><span>countries delivered</span></div><div><b>İscehisar</b><span>own quarry region and workshop</span></div></div>
-    <p class="where">Delivered to Türkiye · Hungary · Sweden · France · Libya · United States · Uzbekistan</p>
-  </div>
-</section>
-<main class="band">
-  <div class="wrap sect" id="stones">
-    <section>
-      <p class="eyebrow">Stone catalogue</p>
-      <h2 class="h1">Choose your stone</h2>
-      <p class="lede">Pull a stone to the right to see projects made with it. Pull it to the left to see the slabs.</p>
-      <div class="tools">
-        <input class="search" id="q" type="search" placeholder="Search by name, code or material" aria-label="Search stones">
-        <div class="chips" id="mats" role="group" aria-label="Stone type"></div>
-        <div class="chips" id="chips" role="group" aria-label="Colour"></div>
-      </div>
-      <div class="hint" role="note" aria-label="Swipe a stone left for slabs, right for projects">
-        <span class="side l"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Slabs</span>
-        <span class="track" aria-hidden="true"><span class="thumb"></span></span>
-        <span class="side r">Projects<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
-      </div>
-      <div class="meta"><span id="cnt"></span><div class="seg" role="group" aria-label="Group by"><button type="button" data-v="mat" aria-pressed="true">By type</button><button type="button" data-v="col" aria-pressed="false">By colour</button></div></div>
-      <div id="list"></div>
-      <p class="note">Prototype. Filled dot: real slab photo. Hollow dot: representative AI texture until a real photo is added. Within each type, stones follow the colour chart order (DS codes).</p>
-    </section>
-    <aside class="viewer" id="viewer" aria-live="polite">
-      <div class="vh">
-        <h2 id="vTitle">Onyx</h2>
-        <div class="tabs" role="group" aria-label="View">
-          <button type="button" data-m="slabs" aria-pressed="false">Slabs</button>
-          <button type="button" data-m="projects" aria-pressed="true">Projects</button>
-          <button type="button" data-m="rep" aria-pressed="false">Representative</button>
-        </div>
-        <button type="button" class="close" id="close" aria-label="Close">×</button>
-      </div>
-      <div class="car" id="car" tabindex="0"></div>
-      <div class="vf"><span id="count">1 / 2</span><div class="nav"><button type="button" id="prev" aria-label="Previous">←</button><button type="button" id="next" aria-label="Next">→</button></div></div>
-    </aside>
-  </div>
+<section id="designs"><div class="w"><h2>2027 designs</h2><p class="lead">New pieces for hotels, restaurants and homes, made to order in any stone and size.</p>
+<div class="dg"><div class="dcard"><img src="img/d27-b7.webp" alt="Diamond Fluted freestanding basin"><span class="ai">AI</span><p>Diamond Fluted freestanding basin</p><button class="add" data-add="Diamond Fluted freestanding basin" data-kind="Design">Add to quote</button></div><div class="dcard"><img src="img/d27-61.webp" alt="Fluted Diamond hotel reception desk"><span class="ai">AI</span><p>Fluted Diamond hotel reception desk</p><button class="add" data-add="Fluted Diamond hotel reception desk" data-kind="Design">Add to quote</button></div><div class="dcard"><img src="img/d27-56.webp" alt="Backlit fluted onyx bar counter"><span class="ai">AI</span><p>Backlit fluted onyx bar counter</p><button class="add" data-add="Backlit fluted onyx bar counter" data-kind="Design">Add to quote</button></div><div class="dcard"><img src="img/d27-55.webp" alt="Convex fluted bathtub"><span class="ai">AI</span><p>Convex fluted bathtub</p><button class="add" data-add="Convex fluted bathtub" data-kind="Design">Add to quote</button></div></div>
+<p class="note">Design visualisations; each piece is made to order.</p></div></section>
 
-  <section class="book sect" id="projects" aria-labelledby="bookT">
-    <p class="eyebrow">Projects</p>
-    <h2 id="bookT">Project book</h2>
-    <p>From construction to completion. Each panel set follows one site: rough works, stone installation and the finished space.</p>
-    <div class="cats" id="bcats" role="tablist" aria-label="Project categories"></div>
-    <ul class="bgrid" id="bgrid"></ul>
-  </section>
-  <section class="book sect" id="designs" aria-labelledby="desT">
-    <p class="eyebrow">2027 design collection</p>
-    <h2 id="desT">Designed for your project</h2>
-    <p>New pieces for hotels, restaurants, spas and residences, made to order in any stone and size in our İscehisar workshop. Send us your drawings and quantities for a quotation.</p>
-    <ul class="dgrid" id="dgrid"></ul>
-    <p class="dnote">Design visualisations. Every piece is made to order; finishes and dimensions are confirmed in the quotation.</p>
-  </section>
-  <section class="book sect" id="production" aria-labelledby="prodT">
-    <p class="eyebrow">Workshop</p>
-    <h2 id="prodT">Inside our production</h2>
-    <p>From quarry block to packed crate: cutting, calibrating, profiling, finishing and export packing in our own workshops.</p>
-    <ul class="bgrid" id="pgrid"></ul>
-  </section>
-  <section class="story sect" id="story" aria-labelledby="storyT">
-    <div class="story-in">
-      <div class="photos">
-        <figure class="polaroid p1" style="margin:0"><img src="img/about-quarry.webp" alt="Grandfather and grandson in an Afyon marble quarry" loading="lazy" decoding="async"><span>Afyon quarries · with our grandfather</span></figure>
-        <figure class="polaroid p2" style="margin:0"><img src="img/about-pointing.webp" alt="Grandfather pointing across the quarry floor" loading="lazy" decoding="async"></figure>
-      </div>
-      <div>
-        <p class="kick" lang="en">Our story</p>
-        <h2 id="storyT">A family trade, passed down</h2>
-        <p>Marble is our family trade. Our grandfather spent his life in the quarries of Afyon, reading each bench of stone before it was cut. We grew up beside him on the quarry floor, and we still work the way he taught us: by eye, by hand and with patience.</p>
-        <p>Docimeon takes its name from ancient Dokimeion, the marble city of Phrygia near today's İscehisar, whose stone once travelled as far as Rome. Every block we select still begins in these same hills.</p>
-        <p class="sig">Dedicated to the memory of our grandfather, who taught us to read the stone.</p>
-      </div>
-    </div>
-  </section>
-  <section class="book sect" id="mosaics" aria-labelledby="mosT">
-    <p class="eyebrow">Collection</p>
-    <h2 id="mosT">Mosaic collection</h2>
-    <p>Hand-assembled natural stone mosaics in marble, travertine and limestone: hexagon, herringbone, chevron, basket weave, arabesque, fish scale and bespoke patterns.</p>
-    <ul class="mgrid" id="mgrid"></ul>
-  </section>
-  <section class="contact sect" id="contact" aria-labelledby="conT">
-    <div class="contact-in">
-      <div>
-        <p class="eyebrow">Contact</p>
-        <h2 id="conT">Tell us about your project</h2>
-        <p>Send drawings, quantities or a photo of the space. We reply with stone options, samples and a quotation, usually within two working days.</p>
-        <div class="ctas"><a class="btn p" href="mailto:info@docimeonstone.com?subject=Project%20enquiry">Request a quote</a><a class="btn s" href="https://wa.me/905326599619">WhatsApp</a></div>
-        <ul class="soc " aria-label="Social media"><li><a href="https://www.instagram.com/docimeonstone/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a></li><li><a href="https://www.facebook.com/profile.php?id=100083567282844" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></a></li><li><a href="https://www.youtube.com/@docimeonstone" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a></li><li><a href="https://www.pinterest.com/docimeonstone/" target="_blank" rel="noopener" aria-label="Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12c0 5.1 3.2 9.4 7.6 11.2-.1-.9-.2-2.4 0-3.4.2-.9 1.4-6 1.4-6s-.4-.7-.4-1.8c0-1.7 1-2.9 2.2-2.9 1 0 1.5.8 1.5 1.7 0 1-.7 2.6-1 4-.3 1.2.6 2.2 1.8 2.2 2.1 0 3.8-2.2 3.8-5.5 0-2.9-2.1-4.9-5-4.9-3.4 0-5.4 2.6-5.4 5.2 0 1 .4 2.1.9 2.7.1.1.1.2.1.3l-.3 1.4c-.1.2-.2.3-.4.2-1.5-.7-2.4-2.9-2.4-4.6 0-3.8 2.8-7.3 7.9-7.3 4.2 0 7.4 3 7.4 6.9 0 4.1-2.6 7.5-6.2 7.5-1.2 0-2.4-.6-2.8-1.4l-.7 2.9c-.3 1-1 2.4-1.5 3.1 1.1.4 2.3.5 3.5.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg></a></li><li><a href="https://www.tiktok.com/@docimeon.stone" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9a7.3 7.3 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5z"/></svg></a></li><li><a href="https://x.com/docimeon_stone" target="_blank" rel="noopener" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.8l-5.3-6.9L4.8 22H1.7l8.1-9.3L1 2h7l4.8 6.3L18.9 2zm-1.2 18h1.9L7.4 4H5.4l12.3 16z"/></svg></a></li></ul>
-      </div>
-      <div class="cards">
-        <div class="ci"><span>Email</span><a href="mailto:info@docimeonstone.com">info@docimeonstone.com</a></div>
-        <div class="ci"><span>Phone</span><a href="tel:+905326599619">+90 532 659 96 19</a></div>
-        <div class="ci"><span>Office</span><div>Sinanoğlu Sokak No: 13/1, İscehisar, Afyonkarahisar, Türkiye</div></div>
-        <div class="ci"><span>Workshop</span><div>İscehisar Küçük Sanayi Sitesi No: 54, İscehisar, Afyonkarahisar</div></div>
-        <div class="ci"><span>Tables</span><a href="https://docimeonhome.com">Marble tables and furniture at Docimeon Home</a></div>
-      </div>
-    </div>
-  </section>
-</main>
-<footer class="foot"><span>© Docimeon Stone Mermer İthalat İhracat Ltd. Şti.</span><ul class="soc sm" aria-label="Social media"><li><a href="https://www.instagram.com/docimeonstone/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a></li><li><a href="https://www.facebook.com/profile.php?id=100083567282844" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></a></li><li><a href="https://www.youtube.com/@docimeonstone" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a></li><li><a href="https://www.pinterest.com/docimeonstone/" target="_blank" rel="noopener" aria-label="Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12c0 5.1 3.2 9.4 7.6 11.2-.1-.9-.2-2.4 0-3.4.2-.9 1.4-6 1.4-6s-.4-.7-.4-1.8c0-1.7 1-2.9 2.2-2.9 1 0 1.5.8 1.5 1.7 0 1-.7 2.6-1 4-.3 1.2.6 2.2 1.8 2.2 2.1 0 3.8-2.2 3.8-5.5 0-2.9-2.1-4.9-5-4.9-3.4 0-5.4 2.6-5.4 5.2 0 1 .4 2.1.9 2.7.1.1.1.2.1.3l-.3 1.4c-.1.2-.2.3-.4.2-1.5-.7-2.4-2.9-2.4-4.6 0-3.8 2.8-7.3 7.9-7.3 4.2 0 7.4 3 7.4 6.9 0 4.1-2.6 7.5-6.2 7.5-1.2 0-2.4-.6-2.8-1.4l-.7 2.9c-.3 1-1 2.4-1.5 3.1 1.1.4 2.3.5 3.5.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg></a></li><li><a href="https://www.tiktok.com/@docimeon.stone" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9a7.3 7.3 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5z"/></svg></a></li><li><a href="https://x.com/docimeon_stone" target="_blank" rel="noopener" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.8l-5.3-6.9L4.8 22H1.7l8.1-9.3L1 2h7l4.8 6.3L18.9 2zm-1.2 18h1.9L7.4 4H5.4l12.3 16z"/></svg></a></li></ul><span>İscehisar, Afyonkarahisar · <a href="#top">Back to top</a></span></footer>
+<section id="workshop"><div class="w ws"><div><h2>Our own workshop</h2><p class="lead">Blocks are chosen in the Afyon quarries and cut, calibrated, profiled and packed for export in İscehisar, near ancient Dokimeion, whose marble once travelled to Rome.</p>
+<ul class="steps"><li>Gangsaw Block Cutting</li><li>Fluted Surfaces and Profiled Pieces</li><li>CNC Drilling and Export Packaging</li></ul></div>
+<div class="pics"><img src="img/prod-gangsaw.webp" alt="Gangsaw Block Cutting"><img src="img/prod-fluted-profiling.webp" alt="Fluted Surfaces and Profiled Pieces"><img src="img/prod-packaging.webp" alt="CNC Drilling and Export Packaging"></div></div></section>
 
-<script src="data.js"></script>
-<script src="gal.js"></script>
-<script>
-{
-const COLORS = [['all','All',''],[1,'1000 Beige & gold','#c9a46a'],[3,'3000 Red & pink','#a33b35'],[4,'4000 Violet','#6e3d6b'],[5,'5000 Blue','#4d6f93'],[6,'6000 Green','#2f6b45'],[7,'7000 Grey','#8d8a86'],[8,'8000 Brown','#6b4a2e'],[9,'9000 White & black','linear-gradient(90deg,#f1ede6 50%,#141414 50%)']];
-const GNAME = {1:'Beige & gold',3:'Red & pink',4:'Violet',5:'Blue',6:'Green',7:'Grey',8:'Brown',9:'White & black'};
-const $ = id => document.getElementById(id);
-const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const BOOK = [
- ['img/col-kemerburgaz.webp','Villa · Kemerburgaz, Istanbul','Vanilla Beige Marble','Construction|Installation|Completed'],
- ['img/col-konya.webp','Mosque Complex · Konya','Galala Limestone','Construction|Installation|Completed'],
- ['img/col-buyukada.webp','Mansion · Büyükada, Istanbul','Tundra Gray','Construction|Installation|Completed'],
- ['img/col-izmir.webp','Villa · Çeşme, İzmir','Silver Travertine','Construction|Installation|Completed'],
- ['img/col-sisli-onyx.webp','Onyx Bar · Şişli Residence, Istanbul','Satin Onyx','Slab|Fabrication|Completed'],
- ['img/col-edirne.webp','Palace Restoration · Edirne','Marmara White','Site|Carving|Installation'],
- ['img/col-bursa.webp','Dervish Lodge Fountain · Bursa','Marmara White',''],
- ['img/col-limestone-tatami.webp','Tatami Limestone Facade','Limestone','Construction|Installation|Completed'],
- ['img/col-tundra.webp','Entrance Hall · Floor and Wall','Tundra Gray','Installation|Completed'],
- ['img/col-classic-light.webp','Split-Face Garden Wall','Classic Light Travertine',''],
- ['img/col-taksim.webp','Mosque · Taksim, Istanbul','Facade: Limestone and Light Emperador · Floor: Burdur Beige and Dark Emperador',''],
- ['img/col-hamam.webp','Turkish Bath · Five-Star Hotel, Bosphorus','Marmara Equator',''],
- ['img/col-kirklareli.webp','Villa Terrace · Kırklareli','Tundra Gray','Construction|Installation|Completed'],
- ['img/col-silivri.webp','Farm Pool · Silivri','Tundra Gray',''],
- ['img/col-ankara.webp','Hotel Lift Lobby · Ankara','Sivec','Construction|Installation|Completed'],
- ['img/col-stockholm.webp','Restaurant Arches and Niches · Stockholm','Limestone','Production|Installation|Completed'],
- ['img/col-hungary-bath.webp','Hotel Bathroom Vanity · Hungary','Marmara Panda','Frame|Installation|Completed'],
- ['img/col-hungary-counter.webp','Hotel Vanity Counters · Hungary','Salmon Onyx · Black Pearl','Construction|Fabrication|Completed'],
- ['img/col-nantes.webp','Villa Floor · Nantes, France','Muğla White','Construction|Installation|Completed'],
- ['img/col-bodrum.webp','Floor Restoration · Yalıkavak, Bodrum','Rustic Green Limestone','Before|Restoration|Completed'],
- ['img/col-kirklareli-bath.webp','Classic Bathroom · Kırklareli','Burdur Beige','Installation|Detail|Completed'],
- ['img/col-bursa-gumustepe.webp','Garden Wall · Gümüştepe, Bursa','Classic Travertine Cross Cut','Foundation|Installation|Completed'],
- ['img/col-silivri-facade.webp','Farm House Facade · Silivri','Limestone','Production|Completed'],
- ['img/col-silivri-villa.webp','Villa Facade · Silivri','Travertine','Construction|Installation|Completed'],
- ['img/col-silivri-mosaic.webp','Stone Mosaic Panel · Silivri','Mixed Colour Natural Stone',''],
- ['img/col-maslak.webp','Residence · Maslak, Istanbul','Tundra Gray',''],
- ['img/col-mimarsinan.webp','Villa Fireplace · Mimarsinan','Travertine',''],
- ['img/col-alacadag.webp','Limestone Quarry · Alacadağ','Limestone','Quarry|Blocks|Surface'],
- ['img/col-yesilyurt.webp','Limestone Slabs · Yeşilyurt','Limestone','Slabs|Surface|Ready to Ship'],
- ['img/col-huseyinalan.webp','Mosque · Hüseyinalan, Uludağ','Travertine','Construction|Cladding'],
- ['img/col-altinova.webp','Villa Facade · Altınova','Limestone','Construction|Installation|Completed'],
- ['img/col-omerli.webp','Villa Residences · Ömerli','Muğla White','Construction|Installation|Completed'],
- ['img/col-maslak-ofis.webp','Office Lobby · Maslak, Istanbul','Floor: Vanilla · Border: Light Emperador','Construction|Installation|Completed'],
- ['img/grid-uludag-spa.webp','Hotel Spa and Turkish Bath · Uludağ, Bursa','Marmara',''],
- ['img/grid-uskudar-hamam.webp','Turkish Bath · Üsküdar, Istanbul','Afyon White',''],
- ['img/grid-karaagac.webp','Villa Feature Wall · Karaağaç, Istanbul','Black Pearl',''],
- ['img/grid-alkent.webp','Villa · Alkent 2000, Büyükçekmece','Mixed Colour Natural Stone',''],
- ['img/grid-zekeriyakoy-bath.webp','Villa Bathrooms · Zekeriyaköy, Istanbul','Silver Dragon',''],
- ['img/grid-buyukcekmece-showroom.webp','Factory Showroom Floors · Büyükçekmece','Alexander Black',''],
- ['img/grid-zekeriyakoy-facade.webp','Villa Facade · Zekeriyaköy, Istanbul','Limestone',''],
- ['img/grid-sultanbeyli.webp','Wedding Hall Floors · Sultanbeyli, Istanbul','Vanilla',''],
- ['img/grid-usa.webp','Residence · Fluted Facade and Fireplace Wall · USA','Limestone',''],
- ['img/grid-hungary-lobby.webp','Hotel Lobby and Reception · Hungary','Nero Picasso',''],
- ['img/col-movenpick.webp','Hotel Spa, Pool and Turkish Bath · Marmara Sea, Istanbul','Tundra Gray',''],
- ['img/col-fior.webp','Kitchen Countertop and Island','Fior di Bosco',''],
- ['img/col-fireplace.webp','Limestone Fireplace Lounge','Limestone',''],
- ['img/col-mihrap.webp','Carved Limestone Mihrab','Limestone','Carving|Detail|Assembly'],
- ['img/col-gokturk.webp','Villa Facade · Göktürk, Istanbul','',''],
- ['img/col-eskisehir.webp','Residence Sills and Steps · Eskişehir','Burdur Beige',''],
- ['img/col-libya.webp','Export Vanities and Floor Inlays · Libya','Pietra Grey',''],
- ['img/col-amorf.webp','Sculpted Stone Reception Pieces','Pietra Grey',''],
- ['img/col-abd.webp','Residences · Travertine Interiors, Pools and Gates · USA','Travertine',''],
- ['img/col-clfloor.webp','Travertine Floors · Kitchen, Hall and Bathroom','Classic Light Travertine',''],
- ['img/col-dokimeion.webp','Ancient Dokimeion Marble Heritage · İscehisar','Dokimeion Marble',''],
-];
-const TITLE = Object.fromEntries(BOOK.map(b => [b[0], b])); 
-const stages = g => g ? `<div class="stages">${g.split('|').map((x, i) => `<span>${String(i + 1).padStart(2, '0')} · ${esc(x)}</span>`).join('')}</div>` : '';
-const G = typeof GAL === 'object' ? GAL : {};
-const spr = (src, i) => { const [p, n] = G[src]; return `background-image:url('${p}');background-size:100% ${n * 100}%;background-position:0 ${n > 1 ? i / (n - 1) * 100 : 0}%`; };
-const gstrip = src => { const g = G[src]; if (!g) return ''; return `<div class="gcount">${g[1]} project photos</div><div class="gstrip">${Array.from({length: g[1]}, (_, i) => `<button type="button" data-g="${src}" data-i="${i}" aria-label="Open photo ${i + 1}" style="${spr(src, i)}"></button>`).join('')}</div>`; };
-const CATS = [['all','All projects'],['hotel','Hotels & Spas'],['villa','Villas & Residences'],['sacred','Mosques & Heritage'],['commercial','Restaurants & Commercial'],['intl','International'],['quarry','Quarry & Slabs']];
-const catOf = t => /Hungary|Stockholm|France|USA|Libya|Uzbekistan/.test(t) ? 'intl' : /Quarry|Slabs ·/.test(t) ? 'quarry' : /Hotel|Spa|Turkish Bath/.test(t) ? 'hotel' : /Mosque|Palace|Lodge|Mihrab|Heritage|Carved/.test(t) ? 'sacred' : /Restaurant|Office|Showroom|Wedding|Bar|Reception|Countertop|Sculpted/.test(t) ? 'commercial' : 'villa';
-const bcount = c => c === 'all' ? BOOK.length : BOOK.filter(b => catOf(b[1]) === c).length;
-$('bcats').innerHTML = CATS.filter(([c]) => bcount(c)).map(([c, n], i) => `<button type="button" role="tab" data-c="${c}" aria-selected="${i === 0}">${n}<span>${bcount(c)}</span></button>`).join('');
-$('bcats').addEventListener('click', e => { const b = e.target.closest('button[data-c]'); if (!b) return; $('bcats').querySelectorAll('button').forEach(x => x.setAttribute('aria-selected', x === b)); const c = b.dataset.c; $('bgrid').querySelectorAll('.bcard').forEach(li => li.hidden = c !== 'all' && li.dataset.c !== c); });
-$('bgrid').innerHTML = BOOK.map(([src, t, st, g]) => `<li class="bcard" data-c="${catOf(t)}"><div class="frame"><img src="${src}" alt="${esc(t)}" loading="lazy" decoding="async">${stages(g)}</div><div class="bmeta"><b>${esc(t)}</b><span class="${st ? '' : 'tbc'}">${esc(st || 'Stone to be confirmed')}</span></div>${gstrip(src)}</li>`).join('');
-const lb = document.createElement('div'); lb.id = 'lb'; lb.innerHTML = '<div class="lbimg" role="img" aria-label="Project photo"></div><div class="lbt"></div><div class="lbnav"><button type="button" data-d="-1" aria-label="Previous">‹</button><button type="button" data-x aria-label="Close">×</button><button type="button" data-d="1" aria-label="Next">›</button></div>'; document.body.appendChild(lb);
-let lbG = null, lbI = 0;
-const lbShow = () => { const n = G[lbG][1]; lb.querySelector('.lbimg').setAttribute('style', spr(lbG, lbI)); lb.querySelector('.lbt').textContent = `${TITLE[lbG] ? TITLE[lbG][1] : ''} · ${lbI + 1} / ${n}`; };
-$('bgrid').addEventListener('click', e => { const b = e.target.closest('button[data-g]'); if (!b) return; lbG = b.dataset.g; lbI = +b.dataset.i; lbShow(); lb.classList.add('on'); });
-lb.addEventListener('click', e => { const b = e.target.closest('button'); if (b && b.dataset.d) { const n = G[lbG][1]; lbI = (lbI + +b.dataset.d + n) % n; lbShow(); } else if ((b && 'x' in b.dataset) || e.target === lb) lb.classList.remove('on'); });
-document.addEventListener('keydown', e => { if (!lb.classList.contains('on')) return; if (e.key === 'Escape') lb.classList.remove('on'); if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const n = G[lbG][1]; lbI = (lbI + (e.key === 'ArrowRight' ? 1 : -1) + n) % n; lbShow(); } });
-const PROD = [
- ['img/prod-limestone-slabs.webp','Limestone Slab Production · Calibrating, Polishing, Stacking'],
- ['img/prod-gangsaw.webp','Gangsaw Block Cutting'],
- ['img/prod-blocks.webp','Quarry Blocks · Selection, Marking and Transport'],
- ['img/prod-fluted-profiling.webp','Fluted Surfaces and Profiled Pieces'],
- ['img/prod-balustrades.webp','Balustrades · Turned and Installed'],
- ['img/prod-dry-lay.webp','Dry Lay Inspection · Beige and Grey Marble Tiles'],
- ['img/prod-packaging.webp','CNC Drilling and Export Packaging'],
- ['img/prod-red-travertine.webp','Red Travertine · Tumbled Tiles'],
- ['img/prod-fireplaces.webp','Carved Marble Fireplaces'],
- ['img/prod-impregnation.webp','Impregnation · Sealed Grey Marble Slabs'],
- ['img/prod-raked.webp','Raked and Split Limestone Surfaces'],
- ['img/prod-beysehir-trays.webp','Beyşehir Black · Tray and Sink Mock-Ups'],
- ['img/prod-bridge-saw.webp','Bridge Saw Cutting'],
- ['img/prod-robot-profiling.webp','Robotic Profiling · Limestone Mouldings'],
- ['img/prod-fluted-mockup.webp','Fluted Profile Mock-Ups'],
- ['img/prod-sinks.webp','Carved Basins and Fluted Sinks'],
-];
-const DES = [["img/d27-b7.webp", "Diamond Fluted freestanding basin", "Verde Guatemala, antique bronze", 0], ["img/d27-b5.webp", "Diamond freestanding basin", "Calacatta Viola", 0], ["img/d27-b3.webp", "Kanal fluted column basin", "Ivory travertine", 0], ["img/d27-b6.webp", "Zümrüt emerald-cut basin", "Picasso marble", 0], ["img/d27-b4.webp", "Kanal oval reeded basin", "Rosa travertine", 0], ["img/d27-b1.webp", "Mono cylinder basin", "Marmara White", 0], ["img/d27-b2.webp", "Mono chamfered basin", "Ivory travertine", 0], ["img/d27-b8.webp", "Lumen backlit onyx basin", "Honey onyx, bronze", 1], ["img/d27-61.webp", "Fluted Diamond hotel reception desk", "Travertine, Calacatta Gold", 0], ["img/d27-56.webp", "Backlit fluted onyx bar counter", "Honey onyx, Nero Marquina", 1], ["img/d27-57.webp", "Ripple relief feature wall and bench", "White marble", 0], ["img/d27-47.webp", "Four-profile fluted wall with Diamond console", "Limestone", 0], ["img/d27-55.webp", "Convex fluted bathtub", "Travertine", 0], ["img/d27-14.webp", "Hotel double vanity", "Natural stone", 0], ["img/d27-51.webp", "Square fluted vanity with Diamond basin", "Calacatta Viola", 0], ["img/d27-60.webp", "Fluted farmhouse kitchen sink", "Travertine", 0], ["img/d27-32.webp", "Modern wall fountain", "Travertine", 0], ["img/d27-28.webp", "Modern hammam kurna set", "Marble", 0], ["img/d27-13.webp", "Café bistro tables", "Marble", 0], ["img/d27-16.webp", "Restaurant table with fluted base", "Marble", 0], ["img/d27-15.webp", "Buffet display risers", "Marble", 0], ["img/d27-36.webp", "Backlit onyx headboard", "Onyx", 1], ["img/d27-10.webp", "Onyx Diamond pendant light", "Onyx", 1], ["img/d27-52.webp", "Surface library: fluted, raked, split-face", "All stones", 0]];
-$('dgrid').innerHTML = DES.map(([src,t,st,lux]) => { const sub = encodeURIComponent('Quotation request: '+t); const wa = encodeURIComponent('Hello Docimeon Stone, I would like a quotation for: '+t); return `<li class="dcard"><img src="${src}" alt="${esc(t)}" loading="lazy" decoding="async" width="900" height="1125"><div class="dmeta">${lux?'<span class="lux">LUXURY</span>':''}<b>${esc(t)}</b><span>${esc(st)}</span><div class="dq"><a class="p" href="mailto:info@docimeonstone.com?subject=${sub}">Request a quote</a><a href="https://wa.me/905326599619?text=${wa}" target="_blank" rel="noopener">WhatsApp</a></div></div></li>`; }).join('');
-$('pgrid').innerHTML = PROD.map(([src, t]) => `<li class="bcard"><div class="frame"><img src="${src}" alt="${esc(t)}" loading="lazy" decoding="async"></div><div class="bmeta"><b>${esc(t)}</b></div></li>`).join('');
-$('mgrid').innerHTML = Array.from({length:96},(_, i) => `<li><div class="mtile" role="img" aria-label="Natural stone mosaic pattern" style="background-position:${(i % 12) / 11 * 100}% ${Math.floor(i / 12) / 7 * 100}%"></div></li>`).join('');
-const mb = document.getElementById('mbtn'), mn = document.getElementById('menu');
-mb.addEventListener('click', () => { const o = mn.classList.toggle('open'); mb.setAttribute('aria-expanded', o); });
-mn.addEventListener('click', e => { if (e.target.closest('a')) { mn.classList.remove('open'); mb.setAttribute('aria-expanded', false); } });
-document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (!a) return; const id = a.getAttribute('href').slice(1); const t = id === 'top' ? document.body : document.getElementById(id); if (!t) return; e.preventDefault(); const y = id === 'top' ? 0 : t.getBoundingClientRect().top + window.scrollY - 72; window.scrollTo({ top: y, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
-document.getElementById('fStones').textContent = S.length; document.getElementById('fProj').textContent = BOOK.length;
-const viewer = $('viewer'), car = $('car'), list = $('list');
-let cur = Math.max(0, S.findIndex(s => s.n === 'Calacatta Gold')), mode = 'rep', color = 'all', q = '', mat = 'all', view = 'mat';
-const MATS = ['Marble','Beige Marble','Travertine','Limestone','Onyx','Quartzite','Granite','Dolomite','Agate','Basalt'];
-$('mats').innerHTML = [['all','All types']].concat(MATS.map(m => [m, m + ' · ' + S.filter(s => s.k === m).length])).map(([k, l]) => `<button type="button" class="chip" data-k="${k}" aria-pressed="${k === 'all'}">${esc(l)}</button>`).join('');
-$('mats').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; mat = b.dataset.k; $('mats').querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); });
-document.querySelector('.seg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; view = b.dataset.v; document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); });
+<section class="quote" id="quote"><div class="w qg"><div><h2>Request a quote</h2><p class="lead">Tell us what you need. We reply with stone options, samples and a price, usually within two working days.</p>
+<div class="qlist" id="qlist"></div>
+<div class="ci"><span>Email</span><a href="mailto:info@docimeonstone.com">info@docimeonstone.com</a></div><div class="ci"><span>Phone</span>+90 532 659 96 19</div><div class="ci"><span>Workshop</span>İscehisar, Afyonkarahisar, Türkiye</div><div class="ci"><span>Furniture</span><a href="https://docimeonhome.com">Docimeon Home</a></div></div>
+<form name="quote" method="POST" data-netlify="true" netlify-honeypot="company" id="qform"><input type="hidden" name="form-name" value="quote"><input type="hidden" name="items" id="qitems"><p hidden><input name="company"></p>
+<div class="row2"><label><span>Project type</span><select name="project"><option>Villa or home</option><option>Hotel or spa</option><option>Mosque</option><option>Restaurant or retail</option><option>Office or public building</option><option>Other</option></select></label>
+<label><span>Where it's used</span><select name="use"><option>Floor</option><option>Wall cladding</option><option>Facade</option><option>Bathroom</option><option>Kitchen countertop</option><option>Stairs</option><option>Several areas</option></select></label></div>
+<div class="row2"><label><span>Approximate area (m²)</span><input name="area" inputmode="numeric" placeholder="e.g. 250"></label>
+<label><span>Finish</span><select name="finish"><option>Not sure yet</option><option>Polished</option><option>Honed</option><option>Brushed</option><option>Sandblasted</option><option>Bush-hammered</option><option>Split-face</option><option>Fluted</option></select></label></div>
+<div class="row2"><label><span>Name</span><input name="name" required autocomplete="name"></label><label><span>Email</span><input name="email" type="email" required autocomplete="email"></label></div>
+<div class="row2"><label><span>Country of delivery</span><input name="country" autocomplete="country-name"></label><label><span>Phone or WhatsApp (optional)</span><input name="phone" autocomplete="tel"></label></div>
+<label><span>Message</span><textarea name="message" rows="4" placeholder="Sizes, thickness, quantities, deadline or a link to drawings"></textarea></label>
+<label class="chk"><input type="checkbox" name="samples" value="yes"> Send me samples of the stones on my list</label>
+<div class="acts"><button class="btn p" type="submit">Send request</button><button class="btn s" type="button" id="waSend">Send on WhatsApp</button></div>
+<p class="ok" id="qok" hidden>Thank you. Your request was sent; we reply within two working days.</p></form></div></section>
 
-$('chips').innerHTML = COLORS.map(([k, l, c]) => `<button type="button" class="chip" data-c="${k}" aria-pressed="${k === 'all'}">${c ? `<i style="background:${c}"></i>` : ''}${l}</button>`).join('');
-$('chips').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; color = b.dataset.c === 'all' ? 'all' : +b.dataset.c; $('chips').querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); });
-$('q').addEventListener('input', e => { q = e.target.value.trim().toLocaleLowerCase('tr'); render(); });
+<footer><div class="w"><span>© Docimeon Stone Mermer İthalat İhracat Ltd. Şti.</span><span><a href="https://www.instagram.com/docimeonstone/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=100083567282844" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@docimeonstone" target="_blank" rel="noopener">YouTube</a><a href="https://www.pinterest.com/docimeonstone/" target="_blank" rel="noopener">Pinterest</a><a href="https://www.tiktok.com/@docimeon.stone" target="_blank" rel="noopener">TikTok</a><a href="https://x.com/docimeon_stone" target="_blank" rel="noopener">X</a></span></div></footer>
+<a class="wa" href="https://wa.me/905326599619" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2Z"/></svg></a>
 
-function row(s, i) {
-  return `<li class="row${i === cur ? ' sel' : ''}" data-i="${i}"><div class="under" aria-hidden="true"><span class="p">Projects</span><span class="s">Slabs</span></div><button type="button" class="pill" aria-label="${esc(s.n)}: arrow right for projects, arrow left for slabs"><img src="${esc(s.strip)}" alt="" loading="lazy" decoding="async"><span class="name"><b class="${s.t === 'ai' ? 'ai' : ''}"></b><span class="code">${esc(s.code)}</span>${esc(s.n)}${s.own ? '<span class="tag">Docimeon</span>' : ''}</span></button></li>`;
-}
-function render() {
-  const match = s => (mat === 'all' || s.k === mat) && (color === 'all' || s.g === color) && (!q || (s.n + ' ' + s.code + ' ' + s.m).toLocaleLowerCase('tr').includes(q));
-  const groups = {};
-  const key = s => view === 'mat' ? s.k : s.g;
-  S.forEach((s, i) => { if (match(s)) (groups[key(s)] = groups[key(s)] || []).push(row(s, i)); });
-  const n = Object.values(groups).reduce((a, g) => a + g.length, 0);
-  $('cnt').textContent = n + (n === 1 ? ' stone' : ' stones');
-  const order = view === 'mat' ? MATS.filter(m => groups[m]) : Object.keys(groups).sort();
-  list.innerHTML = order.map(g => `<h2 class="group">${view === 'mat' ? esc(g) : g + '000'}<span>${view === 'mat' ? '' : GNAME[g] + ' · '}${groups[g].length}</span></h2><ul class="stack">${groups[g].join('')}</ul>`).join('') +
-    (n ? '' : '<p class="empty-list">No stone matches. Try another colour, code or name.</p>');
-  list.querySelectorAll('.row').forEach(bind);
-}
-
-function show(i, m, openSheet) {
-  cur = i; mode = m;
-  const s = S[i];
-  const items = m === 'projects' ? (s.proj || []) : m === 'rep' ? (s.rep || []).map(([src, l]) => [src, 'Representative · ' + l]) : s.slabs.map(src => [src, s.cap || (s.t === 'ai' ? 'Representative texture' : 'Slab photo')]);
-  $('vTitle').textContent = s.code + '  ' + s.n + (s.n.includes(s.m) ? '' : ' · ' + s.m);
-  viewer.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === m));
-  list.querySelectorAll('.row').forEach(r => r.classList.toggle('sel', +r.dataset.i === i));
-  car.innerHTML = items.length
-    ? items.map(([src, cap]) => { const b = TITLE[src]; return b ? `<figure class="slide fit"><div class="frame"><img src="${esc(src)}" alt="${esc(b[1])}">${stages(b[3])}</div><figcaption>${esc(b[1])}</figcaption></figure>` : `<figure class="slide"><img src="${esc(src)}" alt="${esc(s.n + ', ' + cap)}"><figcaption>${esc(cap)}</figcaption></figure>`; }).join('')
-    : `<div class="empty"><div><b>No project photos yet</b>${esc(s.n)} projects will appear here. See the Representative tab meanwhile.</div></div>`;
-  car.scrollLeft = 0; count();
-  if (openSheet) { viewer.classList.add('open'); $('close').focus({preventScroll:true}); }
-}
-function count() {
-  const s = S[cur], n = mode === 'projects' ? (s.proj || []).length : mode === 'rep' ? (s.rep || []).length : s.slabs.length;
-  const k = Math.round(car.scrollLeft / (car.clientWidth || 1));
-  $('count').textContent = n ? `${k + 1} / ${n}` : '0 / 0';
-  $('prev').disabled = k <= 0; $('next').disabled = k >= n - 1;
-}
-car.addEventListener('scroll', count, {passive:true});
-const go = d => car.scrollTo({left: car.scrollLeft + d * car.clientWidth, behavior:'smooth'});
-$('prev').onclick = () => go(-1); $('next').onclick = () => go(1);
-car.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') go(-1); if (e.key === 'ArrowRight') go(1); });
-viewer.querySelectorAll('.tabs button').forEach(b => b.onclick = () => show(cur, b.dataset.m, false));
-$('close').onclick = () => viewer.classList.remove('open');
-document.addEventListener('keydown', e => { if (e.key === 'Escape') viewer.classList.remove('open'); });
-
-function bind(row) {
-  const pill = row.querySelector('.pill'), i = +row.dataset.i;
-  let x0 = null, y0 = 0, dx = 0, horiz = false;
-  function fling(dir) {
-    pill.style.transform = `translateX(${dir * row.clientWidth}px)`;
-    setTimeout(() => { pill.style.transform = ''; show(i, dir > 0 ? ((S[i].proj || []).length ? 'projects' : 'rep') : 'slabs', true); }, 220);
-  }
-  function nudge() {
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    pill.style.transform = 'translateX(36px)';
-    setTimeout(() => pill.style.transform = 'translateX(-36px)', 260);
-    setTimeout(() => pill.style.transform = '', 520);
-  }
-  const release = () => {
-    pill.classList.remove('drag');
-    const lim = row.clientWidth * 0.28;
-    if (dx > lim) fling(1); else if (dx < -lim) fling(-1); else pill.style.transform = '';
-    x0 = null; dx = 0; horiz = false;
-  };
-  pill.addEventListener('pointerdown', e => { x0 = e.clientX; y0 = e.clientY; dx = 0; horiz = false; });
-  pill.addEventListener('pointermove', e => {
-    if (x0 === null) return;
-    const mx = e.clientX - x0, my = e.clientY - y0;
-    if (!horiz && Math.abs(mx) > 8 && Math.abs(mx) > Math.abs(my)) { horiz = true; pill.classList.add('drag'); pill.setPointerCapture(e.pointerId); }
-    if (horiz) { dx = mx; pill.style.transform = `translateX(${dx}px)`; }
-  });
-  pill.addEventListener('pointerup', () => { if (x0 !== null && !horiz) nudge(); release(); });
-  pill.addEventListener('pointercancel', release);
-  pill.addEventListener('keydown', e => {
-    if (e.key === 'ArrowRight') { e.preventDefault(); fling(1); }
-    if (e.key === 'ArrowLeft') { e.preventDefault(); fling(-1); }
-  });
-}
-
-render();
-show(cur, mode, false);
-addEventListener('resize', count);
-}
-</script>
-
-</body>
-</html>
+<div class="modal" id="stoneModal" hidden><div class="mbox"><button class="x" data-close aria-label="Close">×</button><div class="mimg"><img id="smImg" alt=""><span class="ai" id="smAi">AI</span></div><div class="mtxt"><p class="code" id="smCode"></p><h3 id="smName"></h3><p class="meta" id="smMeta"></p><div class="thumbs" id="smThumbs"></div><div class="acts"><button class="btn p" id="smAdd">Add to quote list</button><a class="btn s" id="smWa" target="_blank" rel="noopener">Ask on WhatsApp</a></div></div></div></div>
+<div class="modal" id="projModal" hidden><div class="mbox wide"><button class="x" data-close aria-label="Close">×</button><img id="pmImg" alt=""><div class="pcap"><h3 id="pmT"></h3><p id="pmS"></p><div class="nav2"><button class="btn s" id="pmPrev">Previous</button><button class="btn s" id="pmNext">Next</button></div></div></div></div>
+<div class="modal" id="searchModal" hidden><div class="mbox search"><button class="x" data-close aria-label="Close">×</button><input id="gsQ" type="search" placeholder="Search stones by name, code or type" autocomplete="off"><div id="gsRes"></div></div></div>
+<div class="toast" id="toast" hidden></div>
+<script>const D={"S": [{"n": "Galala Light Limestone", "c": "DS 1001", "k": "Limestone", "g": 1, "i": "img/ai-138.webp", "a": 1, "s": ["img/ai-138.webp"]}, {"n": "White Travertine Vein Cut", "c": "DS 1002", "k": "Travertine", "g": 1, "i": "img/ai-213.webp", "a": 1, "s": ["img/ai-213.webp"]}, {"n": "Vanilla", "c": "DS 1003", "k": "Beige Marble", "g": 1, "i": "img/ai-214.webp", "a": 1, "s": ["img/ai-214.webp"]}, {"n": "Burdur Pure", "c": "DS 1004", "k": "Beige Marble", "g": 1, "i": "img/ai-203.webp", "a": 1, "s": ["img/ai-203.webp"]}, {"n": "White Travertine Cross Cut", "c": "DS 1005", "k": "Travertine", "g": 1, "i": "img/ai-212.webp", "a": 1, "s": ["img/ai-212.webp"]}, {"n": "Burdur Crema", "c": "DS 1006", "k": "Beige Marble", "g": 1, "i": "img/ai-107.webp", "a": 1, "s": ["img/ai-107.webp"]}, {"n": "Rose Beige Light", "c": "DS 1007", "k": "Beige Marble", "g": 1, "i": "img/ai-178.webp", "a": 1, "s": ["img/ai-178.webp"]}, {"n": "White Onyx", "c": "DS 1008", "k": "Onyx", "g": 1, "i": "img/ai-102.webp", "a": 1, "s": ["img/ai-102.webp"]}, {"n": "Cream Travertine", "c": "DS 1009", "k": "Travertine", "g": 1, "i": "img/ai-191.webp", "a": 1, "s": ["img/ai-191.webp"]}, {"n": "Ivory Travertine Vein Cut", "c": "DS 1010", "k": "Travertine", "g": 1, "i": "img/ai-186.webp", "a": 1, "s": ["img/ai-186.webp"]}, {"n": "Soft Beige", "c": "DS 1011", "k": "Beige Marble", "g": 1, "i": "img/ai-125.webp", "a": 1, "s": ["img/ai-125.webp"]}, {"n": "Botticino", "c": "DS 1012", "k": "Beige Marble", "g": 1, "i": "img/ai-166.webp", "a": 1, "s": ["img/ai-166.webp"]}, {"n": "Akhisar Beige", "c": "DS 1013", "k": "Beige Marble", "g": 1, "i": "img/ai-129.webp", "a": 1, "s": ["img/ai-129.webp"]}, {"n": "Likya Beige", "c": "DS 1014", "k": "Beige Marble", "g": 1, "i": "img/ai-128.webp", "a": 1, "s": ["img/ai-128.webp"]}, {"n": "Classic Travertine Cross Cut", "c": "DS 1015", "k": "Travertine", "g": 1, "i": "img/ai-188.webp", "a": 1, "s": ["img/ai-188.webp"]}, {"n": "Calacatta Oro", "c": "DS 1016", "k": "Beige Marble", "g": 1, "i": "img/ai-48.webp", "a": 1, "s": ["img/ai-48.webp"]}, {"n": "Rose Beige", "c": "DS 1017", "k": "Beige Marble", "g": 1, "i": "img/ai-177.webp", "a": 1, "s": ["img/ai-177.webp"]}, {"n": "Galala Limestone", "c": "DS 1018", "k": "Limestone", "g": 1, "i": "img/ai-137.webp", "a": 1, "s": ["img/ai-137.webp"]}, {"n": "Classic Travertine Vein Cut", "c": "DS 1019", "k": "Travertine", "g": 1, "i": "img/ai-187.webp", "a": 1, "s": ["img/ai-187.webp"]}, {"n": "Sivrihisar Fossil", "c": "DS 1020", "k": "Beige Marble", "g": 1, "i": "img/ai-108.webp", "a": 1, "s": ["img/ai-108.webp"]}, {"n": "Amasya Royal", "c": "DS 1021", "k": "Beige Marble", "g": 1, "i": "img/ai-114.webp", "a": 1, "s": ["img/ai-114.webp"]}, {"n": "Cashmere Travertine", "c": "DS 1022", "k": "Travertine", "g": 1, "i": "img/ai-194.webp", "a": 1, "s": ["img/ai-194.webp"]}, {"n": "Sivrihisar Moon", "c": "DS 1023", "k": "Beige Marble", "g": 1, "i": "img/ai-109.webp", "a": 1, "s": ["img/ai-109.webp"]}, {"n": "Diana Royal", "c": "DS 1024", "k": "Beige Marble", "g": 1, "i": "img/ai-149.webp", "a": 1, "s": ["img/ai-149.webp"]}, {"n": "Light Desert Rose Onyx", "c": "DS 1025", "k": "Onyx", "g": 1, "i": "img/ai-182.webp", "a": 1, "s": ["img/ai-182.webp"]}, {"n": "Bursa Beige", "c": "DS 1026", "k": "Beige Marble", "g": 1, "i": "img/ai-208.webp", "a": 1, "s": ["img/ai-208.webp"]}, {"n": "Narcissus", "c": "DS 1027", "k": "Beige Marble", "g": 1, "i": "img/ai-144.webp", "a": 1, "s": ["img/ai-144.webp"]}, {"n": "Burdur Beige", "c": "DS 1028", "k": "Beige Marble", "g": 1, "i": "img/ai-215.webp", "a": 1, "s": ["img/ai-215.webp"]}, {"n": "Satin Onyx", "c": "DS 1029", "k": "Onyx", "g": 1, "i": "img/ai-181.webp", "a": 1, "s": ["img/ai-181.webp"]}, {"n": "River Travertine", "c": "DS 1030", "k": "Travertine", "g": 1, "i": "img/ai-185.webp", "a": 1, "s": ["img/ai-185.webp"]}, {"n": "Diyarbakır Sand", "c": "DS 1031", "k": "Beige Marble", "g": 1, "i": "img/ai-113.webp", "a": 1, "s": ["img/ai-113.webp"]}, {"n": "Denizli Travertine Vein Cut", "c": "DS 1032", "k": "Travertine", "g": 1, "i": "img/ai-118.webp", "a": 1, "s": ["img/ai-118.webp"]}, {"n": "Bubble Onyx", "c": "DS 1033", "k": "Onyx", "g": 1, "i": "img/ai-176.webp", "a": 1, "s": ["img/ai-176.webp"]}, {"n": "Palissandro Vein Cut", "c": "DS 1034", "k": "Beige Marble", "g": 1, "i": "img/ai-30.webp", "a": 1, "s": ["img/ai-30.webp"]}, {"n": "Palissandro Cross Cut", "c": "DS 1035", "k": "Beige Marble", "g": 1, "i": "img/ai-29.webp", "a": 1, "s": ["img/ai-29.webp"]}, {"n": "Amasya Sand", "c": "DS 1036", "k": "Beige Marble", "g": 1, "i": "img/ai-115.webp", "a": 1, "s": ["img/ai-115.webp"]}, {"n": "Cappadocia Travertine Vein Cut", "c": "DS 1037", "k": "Travertine", "g": 1, "i": "img/ai-189.webp", "a": 1, "s": ["img/ai-189.webp"]}, {"n": "Salmon Onyx", "c": "DS 1038", "k": "Onyx", "g": 1, "i": "img/ai-180.webp", "a": 1, "s": ["img/ai-180.webp"]}, {"n": "Spider Beige", "c": "DS 1039", "k": "Beige Marble", "g": 1, "i": "img/ai-152.webp", "a": 1, "s": ["img/ai-152.webp"]}, {"n": "Cappuccino Beige", "c": "DS 1040", "k": "Beige Marble", "g": 1, "i": "img/ai-201.webp", "a": 1, "s": ["img/ai-201.webp"]}, {"n": "Blend Travertine", "c": "DS 1041", "k": "Travertine", "g": 1, "i": "img/ai-193.webp", "a": 1, "s": ["img/ai-193.webp"]}, {"n": "Afyon Rose", "c": "DS 3001", "k": "Marble", "g": 3, "i": "img/ai-73.webp", "a": 1, "s": ["img/ai-73.webp"]}, {"n": "Pink Blush", "c": "DS 3002", "k": "Marble", "g": 3, "i": "img/ai-56.webp", "a": 1, "s": ["img/ai-56.webp"]}, {"n": "Rosso Venato Dolomite", "c": "DS 3003", "k": "Dolomite", "g": 3, "i": "img/ai-146.webp", "a": 1, "s": ["img/ai-146.webp"]}, {"n": "Pink Ice Onyx", "c": "DS 3004", "k": "Onyx", "g": 3, "i": "img/ai-156.webp", "a": 1, "s": ["img/ai-156.webp"]}, {"n": "Rosa Quartzite", "c": "DS 3005", "k": "Quartzite", "g": 3, "i": "img/ai-158.webp", "a": 1, "s": ["img/ai-158.webp"]}, {"n": "Muğla Rose", "c": "DS 3006", "k": "Marble", "g": 3, "i": "img/ai-59.webp", "a": 1, "s": ["img/ai-59.webp"]}, {"n": "Anatolian Red", "c": "DS 3007", "k": "Marble", "g": 3, "i": "img/ai-127.webp", "a": 1, "s": ["img/ai-127.webp"]}, {"n": "Red Hills Quartzite", "c": "DS 3008", "k": "Quartzite", "g": 3, "i": "img/ai-112.webp", "a": 1, "s": ["img/ai-112.webp"]}, {"n": "Imperial Red Granite", "c": "DS 3009", "k": "Granite", "g": 3, "i": "img/ai-199.webp", "a": 1, "s": ["img/ai-199.webp"]}, {"n": "Red Hills", "c": "DS 3010", "k": "Marble", "g": 3, "i": "img/ai-47.webp", "a": 1, "s": ["img/ai-47.webp"]}, {"n": "Rosso Levanto", "c": "DS 3011", "k": "Marble", "g": 3, "i": "img/ai-31.webp", "a": 1, "s": ["img/ai-31.webp"]}, {"n": "Rosso Laguna", "c": "DS 3012", "k": "Marble", "g": 3, "i": "img/rosso-laguna-strip.webp", "a": 0, "s": ["img/rosso-laguna-slab.webp"]}, {"n": "Elazığ Cherry", "c": "DS 3013", "k": "Marble", "g": 3, "i": "img/ai-55.webp", "a": 1, "s": ["img/ai-55.webp"]}, {"n": "Afyon Blackberry Cross Cut", "c": "DS 4002", "k": "Marble", "g": 4, "i": "img/ai-01.webp", "a": 1, "s": ["img/ai-01.webp"]}, {"n": "Afyon Blackberry Vein Cut", "c": "DS 4003", "k": "Marble", "g": 4, "i": "img/ai-02.webp", "a": 1, "s": ["img/ai-02.webp"]}, {"n": "Glacier Dolomite", "c": "DS 5001", "k": "Dolomite", "g": 5, "i": "img/ai-200.webp", "a": 1, "s": ["img/ai-200.webp"]}, {"n": "Azul Macaubas Quartzite", "c": "DS 5002", "k": "Quartzite", "g": 5, "i": "img/ai-163.webp", "a": 1, "s": ["img/ai-163.webp"]}, {"n": "Panda Blue Quartzite", "c": "DS 5003", "k": "Quartzite", "g": 5, "i": "img/ai-122.webp", "a": 1, "s": ["img/ai-122.webp"]}, {"n": "Afyon Blue Grey III", "c": "DS 5004", "k": "Marble", "g": 5, "i": "img/ai-84.webp", "a": 1, "s": ["img/ai-84.webp"]}, {"n": "Blue Wave", "c": "DS 5005", "k": "Marble", "g": 5, "i": "img/ai-28.webp", "a": 1, "s": ["img/ai-28.webp"]}, {"n": "Tundra Blue", "c": "DS 5006", "k": "Marble", "g": 5, "i": "img/ai-204.webp", "a": 1, "s": ["img/ai-204.webp"]}, {"n": "Afyon Blue Grey I", "c": "DS 5007", "k": "Marble", "g": 5, "i": "img/ai-49.webp", "a": 1, "s": ["img/ai-49.webp"]}, {"n": "Afyon Blue Grey II", "c": "DS 5008", "k": "Marble", "g": 5, "i": "img/ai-88.webp", "a": 1, "s": ["img/ai-88.webp"]}, {"n": "Afyon Bardiglio Blue", "c": "DS 5009", "k": "Marble", "g": 5, "i": "img/ai-83.webp", "a": 1, "s": ["img/ai-83.webp"]}, {"n": "Afyon Blue Gold", "c": "DS 5010", "k": "Marble", "g": 5, "i": "img/ai-51.webp", "a": 1, "s": ["img/ai-51.webp"]}, {"n": "Jade Ice", "c": "DS 6001", "k": "Marble", "g": 6, "i": "img/ai-54.webp", "a": 1, "s": ["img/ai-54.webp"]}, {"n": "Green Ice Onyx", "c": "DS 6002", "k": "Onyx", "g": 6, "i": "img/ai-155.webp", "a": 1, "s": ["img/ai-155.webp"]}, {"n": "Green Onyx", "c": "DS 6003", "k": "Onyx", "g": 6, "i": "img/ai-147.webp", "a": 1, "s": ["img/ai-147.webp"]}, {"n": "Green Agate", "c": "DS 6004", "k": "Agate", "g": 6, "i": "img/ai-167.webp", "a": 1, "s": ["img/ai-167.webp"]}, {"n": "Green Turtle Quartzite", "c": "DS 6005", "k": "Quartzite", "g": 6, "i": "img/ai-117.webp", "a": 1, "s": ["img/ai-117.webp"]}, {"n": "Brazilian Green", "c": "DS 6006", "k": "Marble", "g": 6, "i": "img/ai-46.webp", "a": 1, "s": ["img/ai-46.webp"]}, {"n": "Green Turtle", "c": "DS 6007", "k": "Marble", "g": 6, "i": "img/ai-42.webp", "a": 1, "s": ["img/ai-42.webp"]}, {"n": "Serpantine", "c": "DS 6008", "k": "Marble", "g": 6, "i": "img/ai-10.webp", "a": 1, "s": ["img/ai-10.webp"]}, {"n": "Verde Alpi", "c": "DS 6009", "k": "Marble", "g": 6, "i": "img/ai-03.webp", "a": 1, "s": ["img/ai-03.webp"]}, {"n": "Verde Levanto", "c": "DS 6010", "k": "Marble", "g": 6, "i": "img/ai-27.webp", "a": 1, "s": ["img/ai-27.webp"]}, {"n": "Amazon Granite", "c": "DS 6011", "k": "Granite", "g": 6, "i": "img/ai-196.webp", "a": 1, "s": ["img/ai-196.webp"]}, {"n": "Emerald", "c": "DS 6012", "k": "Marble", "g": 6, "i": "img/ai-41.webp", "a": 1, "s": ["img/ai-41.webp"]}, {"n": "Verde Guatemala", "c": "DS 6013", "k": "Marble", "g": 6, "i": "img/ai-81.webp", "a": 1, "s": ["img/ai-81.webp"]}, {"n": "Rain Forest Green", "c": "DS 6014", "k": "Marble", "g": 6, "i": "img/ai-35.webp", "a": 1, "s": ["img/ai-35.webp"]}, {"n": "Verde Forest", "c": "DS 6015", "k": "Marble", "g": 6, "i": "img/ai-80.webp", "a": 1, "s": ["img/ai-80.webp"]}, {"n": "Silver Travertine Cross Cut Premium", "c": "DS 7001", "k": "Travertine", "g": 7, "i": "img/ai-211.webp", "a": 1, "s": ["img/ai-211.webp"]}, {"n": "Silver Travertine Cross Cut", "c": "DS 7002", "k": "Travertine", "g": 7, "i": "img/ai-134.webp", "a": 1, "s": ["img/ai-134.webp"]}, {"n": "Panda Green Quartzite", "c": "DS 7003", "k": "Quartzite", "g": 7, "i": "img/ai-116.webp", "a": 1, "s": ["img/ai-116.webp"]}, {"n": "Silver Travertine Vein Cut Premium", "c": "DS 7004", "k": "Travertine", "g": 7, "i": "img/ai-132.webp", "a": 1, "s": ["img/ai-132.webp"]}, {"n": "Marmara Equator", "c": "DS 7005", "k": "Marble", "g": 7, "i": "img/ai-52.webp", "a": 1, "s": ["img/ai-52.webp"]}, {"n": "Silver Onyx Vein Cut", "c": "DS 7006", "k": "Onyx", "g": 7, "i": "img/ai-101.webp", "a": 1, "s": ["img/ai-101.webp"]}, {"n": "Silver Travertine Vein Cut", "c": "DS 7007", "k": "Travertine", "g": 7, "i": "img/ai-133.webp", "a": 1, "s": ["img/ai-133.webp"]}, {"n": "Silver Travertine Wave", "c": "DS 7008", "k": "Travertine", "g": 7, "i": "img/ai-141.webp", "a": 1, "s": ["img/ai-141.webp"]}, {"n": "Silver Wave", "c": "DS 7009", "k": "Marble", "g": 7, "i": "img/ai-72.webp", "a": 1, "s": ["img/ai-72.webp"]}, {"n": "Tundra Gray", "c": "DS 7010", "k": "Marble", "g": 7, "i": "img/ai-153.webp", "a": 1, "s": ["img/ai-153.webp"]}, {"n": "Greige", "c": "DS 7011", "k": "Beige Marble", "g": 7, "i": "img/ai-126.webp", "a": 1, "s": ["img/ai-126.webp"]}, {"n": "Silver Dragon", "c": "DS 7012", "k": "Marble", "g": 7, "i": "img/ai-61.webp", "a": 1, "s": ["img/ai-61.webp"]}, {"n": "White Stripe", "c": "DS 7013", "k": "Marble", "g": 7, "i": "img/ai-19.webp", "a": 1, "s": ["img/ai-19.webp"]}, {"n": "Grey Cloud", "c": "DS 7014", "k": "Marble", "g": 7, "i": "img/ai-11.webp", "a": 1, "s": ["img/ai-11.webp"]}, {"n": "Grey Harmony", "c": "DS 7015", "k": "Marble", "g": 7, "i": "img/ai-71.webp", "a": 1, "s": ["img/ai-71.webp"]}, {"n": "Aksaray Yaylak Granite", "c": "DS 7016", "k": "Granite", "g": 7, "i": "img/ai-198.webp", "a": 1, "s": ["img/ai-198.webp"]}, {"n": "Silver Branch", "c": "DS 7017", "k": "Marble", "g": 7, "i": "img/ai-119.webp", "a": 1, "s": ["img/ai-119.webp"]}, {"n": "Grey Rain", "c": "DS 7018", "k": "Marble", "g": 7, "i": "img/ai-169.webp", "a": 1, "s": ["img/ai-169.webp"]}, {"n": "Grey Stripe", "c": "DS 7019", "k": "Marble", "g": 7, "i": "img/ai-171.webp", "a": 1, "s": ["img/ai-171.webp"]}, {"n": "Round Agate", "c": "DS 7020", "k": "Agate", "g": 7, "i": "img/ai-160.webp", "a": 1, "s": ["img/ai-160.webp"]}, {"n": "Muğla Gray", "c": "DS 7021", "k": "Marble", "g": 7, "i": "img/ai-75.webp", "a": 1, "s": ["img/ai-75.webp"]}, {"n": "Muğla Tiger Grey", "c": "DS 7022", "k": "Marble", "g": 7, "i": "img/ai-60.webp", "a": 1, "s": ["img/ai-60.webp"]}, {"n": "Kütahya Smoke", "c": "DS 7023", "k": "Marble", "g": 7, "i": "img/ai-00.webp", "a": 1, "s": ["img/ai-00.webp"]}, {"n": "Rustic Green Limestone", "c": "DS 7025", "k": "Limestone", "g": 7, "i": "img/ai-136.webp", "a": 1, "s": ["img/ai-136.webp"]}, {"n": "Paradiso Granite", "c": "DS 7026", "k": "Granite", "g": 7, "i": "img/ai-150.webp", "a": 1, "s": ["img/ai-150.webp"]}, {"n": "Armani Brown", "c": "DS 7027", "k": "Marble", "g": 7, "i": "img/ai-165.webp", "a": 1, "s": ["img/ai-165.webp"]}, {"n": "Black Leopard Quartzite", "c": "DS 7028", "k": "Quartzite", "g": 7, "i": "img/ai-110.webp", "a": 1, "s": ["img/ai-110.webp"]}, {"n": "Marmara Stripe Dark", "c": "DS 7029", "k": "Marble", "g": 7, "i": "img/ai-09.webp", "a": 1, "s": ["img/ai-09.webp"]}, {"n": "Pietra Grey", "c": "DS 7030", "k": "Marble", "g": 7, "i": "img/ai-82.webp", "a": 1, "s": ["img/ai-82.webp"]}, {"n": "Black Agate", "c": "DS 7031", "k": "Agate", "g": 7, "i": "img/ai-120.webp", "a": 1, "s": ["img/ai-120.webp"]}, {"n": "Afyon Bardiglio Dark", "c": "DS 7032", "k": "Marble", "g": 7, "i": "img/ai-40.webp", "a": 1, "s": ["img/ai-40.webp"]}, {"n": "Charcoal Basalt", "c": "DS 7033", "k": "Basalt", "g": 7, "i": "img/ai-145.webp", "a": 1, "s": ["img/ai-145.webp"]}, {"n": "Honey Onyx Vein Cut", "c": "DS 8001", "k": "Onyx", "g": 8, "i": "img/ai-142.webp", "a": 1, "s": ["img/ai-142.webp"]}, {"n": "Sun Travertine Vein Cut", "c": "DS 8002", "k": "Travertine", "g": 8, "i": "img/ai-216.webp", "a": 1, "s": ["img/ai-216.webp"]}, {"n": "Pearl Brown", "c": "DS 8003", "k": "Marble", "g": 8, "i": "img/ai-170.webp", "a": 1, "s": ["img/ai-170.webp"]}, {"n": "Gold Travertine Vein Cut", "c": "DS 8004", "k": "Travertine", "g": 8, "i": "img/ai-184.webp", "a": 1, "s": ["img/ai-184.webp"]}, {"n": "Gold Travertine Cross Cut", "c": "DS 8005", "k": "Travertine", "g": 8, "i": "img/ai-192.webp", "a": 1, "s": ["img/ai-192.webp"]}, {"n": "Honey Onyx", "c": "DS 8006", "k": "Onyx", "g": 8, "i": "img/ai-172.webp", "a": 1, "s": ["img/ai-172.webp"]}, {"n": "Light Emperador", "c": "DS 8007", "k": "Marble", "g": 8, "i": "img/ai-206.webp", "a": 1, "s": ["img/ai-206.webp"]}, {"n": "Orange Ice Onyx", "c": "DS 8008", "k": "Onyx", "g": 8, "i": "img/ai-154.webp", "a": 1, "s": ["img/ai-154.webp"]}, {"n": "Cappuccino Onyx", "c": "DS 8009", "k": "Onyx", "g": 8, "i": "img/ai-174.webp", "a": 1, "s": ["img/ai-174.webp"]}, {"n": "Afyon Amber", "c": "DS 8010", "k": "Marble", "g": 8, "i": "img/ai-86.webp", "a": 1, "s": ["img/ai-86.webp"]}, {"n": "Velvet Onyx", "c": "DS 8012", "k": "Onyx", "g": 8, "i": "img/ai-175.webp", "a": 1, "s": ["img/ai-175.webp"]}, {"n": "Turtle Onyx", "c": "DS 8013", "k": "Onyx", "g": 8, "i": "img/ai-143.webp", "a": 1, "s": ["img/ai-143.webp"]}, {"n": "Emperador Perla", "c": "DS 8014", "k": "Marble", "g": 8, "i": "img/ai-202.webp", "a": 1, "s": ["img/ai-202.webp"]}, {"n": "Petrified Wood", "c": "DS 8015", "k": "Marble", "g": 8, "i": "img/ai-04.webp", "a": 1, "s": ["img/ai-04.webp"]}, {"n": "Light Emperador Classic", "c": "DS 8016", "k": "Marble", "g": 8, "i": "img/ai-183.webp", "a": 1, "s": ["img/ai-183.webp"]}, {"n": "Red Travertine Cross Cut", "c": "DS 8017", "k": "Travertine", "g": 8, "i": "img/ai-210.webp", "a": 1, "s": ["img/ai-210.webp"]}, {"n": "Wood Onyx", "c": "DS 8018", "k": "Onyx", "g": 8, "i": "img/ai-162.webp", "a": 1, "s": ["img/ai-162.webp"]}, {"n": "Rain Forest Gold", "c": "DS 8019", "k": "Marble", "g": 8, "i": "img/ai-20.webp", "a": 1, "s": ["img/ai-20.webp"]}, {"n": "Petrified Wood Agate", "c": "DS 8020", "k": "Agate", "g": 8, "i": "img/ai-159.webp", "a": 1, "s": ["img/ai-159.webp"]}, {"n": "Warm Walnut Travertine Cross Cut", "c": "DS 8021", "k": "Travertine", "g": 8, "i": "img/ai-190.webp", "a": 1, "s": ["img/ai-190.webp"]}, {"n": "Tiger Onyx", "c": "DS 8022", "k": "Onyx", "g": 8, "i": "img/ai-164.webp", "a": 1, "s": ["img/ai-164.webp"]}, {"n": "Tiger Skin", "c": "DS 8023", "k": "Marble", "g": 8, "i": "img/ai-89.webp", "a": 1, "s": ["img/ai-89.webp"]}, {"n": "Warm Walnut Travertine Vein Cut", "c": "DS 8024", "k": "Travertine", "g": 8, "i": "img/ai-131.webp", "a": 1, "s": ["img/ai-131.webp"]}, {"n": "Tiger Eye Agate", "c": "DS 8025", "k": "Agate", "g": 8, "i": "img/ai-157.webp", "a": 1, "s": ["img/ai-157.webp"]}, {"n": "Noche Travertine Cross Cut", "c": "DS 8026", "k": "Travertine", "g": 8, "i": "img/ai-151.webp", "a": 1, "s": ["img/ai-151.webp"]}, {"n": "Emperador Medium", "c": "DS 8027", "k": "Marble", "g": 8, "i": "img/ai-205.webp", "a": 1, "s": ["img/ai-205.webp"]}, {"n": "Noche Travertine Vein Cut", "c": "DS 8028", "k": "Travertine", "g": 8, "i": "img/ai-135.webp", "a": 1, "s": ["img/ai-135.webp"]}, {"n": "Olive Brown", "c": "DS 8029", "k": "Marble", "g": 8, "i": "img/ai-168.webp", "a": 1, "s": ["img/ai-168.webp"]}, {"n": "Dark Emperador", "c": "DS 8030", "k": "Marble", "g": 8, "i": "img/ai-207.webp", "a": 1, "s": ["img/ai-207.webp"]}, {"n": "Tobacco Gold", "c": "DS 8031", "k": "Marble", "g": 8, "i": "img/ai-148.webp", "a": 1, "s": ["img/ai-148.webp"]}, {"n": "Rain Forest Brown", "c": "DS 8032", "k": "Marble", "g": 8, "i": "img/ai-63.webp", "a": 1, "s": ["img/ai-63.webp"]}, {"n": "Saint Laurent", "c": "DS 8033", "k": "Marble", "g": 8, "i": "img/ai-64.webp", "a": 1, "s": ["img/ai-64.webp"]}, {"n": "Afyon White", "c": "DS 9001", "k": "Marble", "g": 9, "i": "img/ai-92.webp", "a": 1, "s": ["img/ai-92.webp"]}, {"n": "Bianco Bandia Artificial Limestone", "c": "DS 9002", "k": "Limestone", "g": 9, "i": "img/ai-173.webp", "a": 1, "s": ["img/ai-173.webp"]}, {"n": "Sivec", "c": "DS 9003", "k": "Marble", "g": 9, "i": "img/ai-17.webp", "a": 1, "s": ["img/ai-17.webp"]}, {"n": "Thassos Dolomite", "c": "DS 9004", "k": "Dolomite", "g": 9, "i": "img/ai-140.webp", "a": 1, "s": ["img/ai-140.webp"]}, {"n": "Muğla White", "c": "DS 9005", "k": "Marble", "g": 9, "i": "img/ai-69.webp", "a": 1, "s": ["img/ai-69.webp"]}, {"n": "Afyon Crystal White", "c": "DS 9006", "k": "Marble", "g": 9, "i": "img/ai-93.webp", "a": 1, "s": ["img/ai-93.webp"]}, {"n": "Muğla Pearl", "c": "DS 9007", "k": "Marble", "g": 9, "i": "img/ai-05.webp", "a": 1, "s": ["img/ai-05.webp"]}, {"n": "Afyon Spider White", "c": "DS 9008", "k": "Marble", "g": 9, "i": "img/ai-38.webp", "a": 1, "s": ["img/ai-38.webp"]}, {"n": "Marmara White", "c": "DS 9009", "k": "Marble", "g": 9, "i": "img/ai-45.webp", "a": 1, "s": ["img/ai-45.webp"]}, {"n": "Marmara Stripe Light", "c": "DS 9010", "k": "Marble", "g": 9, "i": "img/ai-12.webp", "a": 1, "s": ["img/ai-12.webp"]}, {"n": "Marmara Panda", "c": "DS 9068", "k": "Marble", "g": 9, "i": "img/marmara-panda-strip.webp", "a": 0, "s": ["img/marmara-panda-slab.webp"]}, {"n": "Volakas Bianco", "c": "DS 9011", "k": "Marble", "g": 9, "i": "img/ai-77.webp", "a": 1, "s": ["img/ai-77.webp"]}, {"n": "Turkish Calacatta", "c": "DS 9012", "k": "Marble", "g": 9, "i": "img/ai-14.webp", "a": 1, "s": ["img/ai-14.webp"]}, {"n": "Volakas Dolomite", "c": "DS 9013", "k": "Dolomite", "g": 9, "i": "img/ai-103.webp", "a": 1, "s": ["img/ai-103.webp"]}, {"n": "New York", "c": "DS 9014", "k": "Marble", "g": 9, "i": "img/ai-78.webp", "a": 1, "s": ["img/ai-78.webp"]}, {"n": "Carrara Dolomite", "c": "DS 9015", "k": "Dolomite", "g": 9, "i": "img/ai-106.webp", "a": 1, "s": ["img/ai-106.webp"]}, {"n": "Bianco Carrara", "c": "DS 9016", "k": "Marble", "g": 9, "i": "img/ai-13.webp", "a": 1, "s": ["img/ai-13.webp"]}, {"n": "Calacatta", "c": "DS 9017", "k": "Marble", "g": 9, "i": "img/ai-85.webp", "a": 1, "s": ["img/ai-85.webp"]}, {"n": "Thassos", "c": "DS 9018", "k": "Marble", "g": 9, "i": "img/thassos-strip.webp", "a": 0, "s": ["img/thassos-slab.webp"]}, {"n": "Afyon Rainbow", "c": "DS 9019", "k": "Marble", "g": 9, "i": "img/ai-90.webp", "a": 1, "s": ["img/ai-90.webp"]}, {"n": "Afyon Crystal Gold", "c": "DS 9020", "k": "Marble", "g": 9, "i": "img/ai-07.webp", "a": 1, "s": ["img/ai-07.webp"]}, {"n": "Marmara Statuary", "c": "DS 9021", "k": "Marble", "g": 9, "i": "img/ai-15.webp", "a": 1, "s": ["img/ai-15.webp"]}, {"n": "Afyon Blue Vein", "c": "DS 9022", "k": "Marble", "g": 9, "i": "img/ai-87.webp", "a": 1, "s": ["img/ai-87.webp"]}, {"n": "Calacatta Gold", "c": "DS 9023", "k": "Marble", "g": 9, "i": "img/ai-21.webp", "a": 1, "s": ["img/ai-21.webp"]}, {"n": "Statuario", "c": "DS 9024", "k": "Marble", "g": 9, "i": "img/ai-44.webp", "a": 1, "s": ["img/ai-44.webp"]}, {"n": "Ice Crack", "c": "DS 9025", "k": "Marble", "g": 9, "i": "img/ai-23.webp", "a": 1, "s": ["img/ai-23.webp"]}, {"n": "Arabescato Carrara", "c": "DS 9026", "k": "Marble", "g": 9, "i": "img/ai-50.webp", "a": 1, "s": ["img/ai-50.webp"]}, {"n": "Afyon Sugar", "c": "DS 9027", "k": "Marble", "g": 9, "i": "img/ai-91.webp", "a": 1, "s": ["img/ai-91.webp"]}, {"n": "Afyon Gold Grey", "c": "DS 9028", "k": "Marble", "g": 9, "i": "img/ai-32.webp", "a": 1, "s": ["img/ai-32.webp"]}, {"n": "Afyon White Cloud", "c": "DS 9029", "k": "Marble", "g": 9, "i": "img/ai-08.webp", "a": 1, "s": ["img/ai-08.webp"]}, {"n": "Turkish Carrara", "c": "DS 9030", "k": "Marble", "g": 9, "i": "img/ai-16.webp", "a": 1, "s": ["img/ai-16.webp"]}, {"n": "Arabescato Carrara Dolomite", "c": "DS 9031", "k": "Dolomite", "g": 9, "i": "img/ai-104.webp", "a": 1, "s": ["img/ai-104.webp"]}, {"n": "Volakas", "c": "DS 9032", "k": "Marble", "g": 9, "i": "img/volakas-strip.webp", "a": 0, "s": ["img/volakas-slab.webp"]}, {"n": "Bianco Carrara Dolomite", "c": "DS 9033", "k": "Dolomite", "g": 9, "i": "img/ai-105.webp", "a": 1, "s": ["img/ai-105.webp"]}, {"n": "White Wave", "c": "DS 9034", "k": "Marble", "g": 9, "i": "img/ai-66.webp", "a": 1, "s": ["img/ai-66.webp"]}, {"n": "Lilac", "c": "DS 9035", "k": "Marble", "g": 9, "i": "img/ai-70.webp", "a": 1, "s": ["img/ai-70.webp"]}, {"n": "Calacatta Borghini", "c": "DS 9036", "k": "Marble", "g": 9, "i": "img/ai-33.webp", "a": 1, "s": ["img/ai-33.webp"]}, {"n": "Cream Cloud", "c": "DS 9037", "k": "Marble", "g": 9, "i": "img/ai-79.webp", "a": 1, "s": ["img/ai-79.webp"]}, {"n": "White Wood", "c": "DS 9038", "k": "Marble", "g": 9, "i": "img/ai-43.webp", "a": 1, "s": ["img/ai-43.webp"]}, {"n": "White Agate", "c": "DS 9039", "k": "Agate", "g": 9, "i": "img/ai-161.webp", "a": 1, "s": ["img/ai-161.webp"]}, {"n": "White Wood Limestone", "c": "DS 9040", "k": "Limestone", "g": 9, "i": "img/ai-139.webp", "a": 1, "s": ["img/ai-139.webp"]}, {"n": "Afyon White Onyx", "c": "DS 9041", "k": "Onyx", "g": 9, "i": "img/ai-06.webp", "a": 1, "s": ["img/ai-06.webp"]}, {"n": "Afyon White Onyx II", "c": "DS 9042", "k": "Onyx", "g": 9, "i": "img/ai-06.webp", "a": 1, "s": ["img/ai-06.webp"]}, {"n": "Carrara", "c": "DS 9043", "k": "Marble", "g": 9, "i": "img/carrara-strip.webp", "a": 0, "s": ["img/carrara-slab.webp", "img/carrara-b-slab.webp", "img/carrara-c-slab.webp"]}, {"n": "Silver Onyx", "c": "DS 9044", "k": "Onyx", "g": 9, "i": "img/ai-179.webp", "a": 1, "s": ["img/ai-179.webp"]}, {"n": "White Speckle Granite", "c": "DS 9045", "k": "Granite", "g": 9, "i": "img/ai-195.webp", "a": 1, "s": ["img/ai-195.webp"]}, {"n": "Calacatta Green", "c": "DS 9046", "k": "Marble", "g": 9, "i": "img/ai-25.webp", "a": 1, "s": ["img/ai-25.webp"]}, {"n": "Panda White", "c": "DS 9047", "k": "Marble", "g": 9, "i": "img/ai-65.webp", "a": 1, "s": ["img/ai-65.webp"]}, {"n": "Panda Blue", "c": "DS 9048", "k": "Marble", "g": 9, "i": "img/ai-37.webp", "a": 1, "s": ["img/ai-37.webp"]}, {"n": "Kemalpaşa White", "c": "DS 9049", "k": "Marble", "g": 9, "i": "img/kemalpasa-white-strip.webp", "a": 0, "s": ["img/kemalpasa-white-slab.webp"]}, {"n": "Panda Green", "c": "DS 9050", "k": "Marble", "g": 9, "i": "img/ai-36.webp", "a": 1, "s": ["img/ai-36.webp"]}, {"n": "Black Leopard", "c": "DS 9051", "k": "Marble", "g": 9, "i": "img/ai-24.webp", "a": 1, "s": ["img/ai-24.webp"]}, {"n": "Spanish Dark Emperador", "c": "DS 9052", "k": "Marble", "g": 9, "i": "img/ai-124.webp", "a": 1, "s": ["img/ai-124.webp"]}, {"n": "Red Bordeaux", "c": "DS 9053", "k": "Marble", "g": 9, "i": "img/ai-100.webp", "a": 1, "s": ["img/ai-100.webp"]}, {"n": "Ash Black Granite", "c": "DS 9054", "k": "Granite", "g": 9, "i": "img/ai-121.webp", "a": 1, "s": ["img/ai-121.webp"]}, {"n": "Magma Gold", "c": "DS 9055", "k": "Marble", "g": 9, "i": "img/ai-18.webp", "a": 1, "s": ["img/ai-18.webp"]}, {"n": "Nero Picasso", "c": "DS 9056", "k": "Marble", "g": 9, "i": "img/ai-39.webp", "a": 1, "s": ["img/ai-39.webp"]}, {"n": "Alexander Black", "c": "DS 9057", "k": "Marble", "g": 9, "i": "img/ai-74.webp", "a": 1, "s": ["img/ai-74.webp"]}, {"n": "Magma Gold Quartzite", "c": "DS 9058", "k": "Quartzite", "g": 9, "i": "img/ai-111.webp", "a": 1, "s": ["img/ai-111.webp"]}, {"n": "Portoro Gold", "c": "DS 9059", "k": "Marble", "g": 9, "i": "img/ai-62.webp", "a": 1, "s": ["img/ai-62.webp"]}, {"n": "Black Pearl", "c": "DS 9060", "k": "Marble", "g": 9, "i": "img/ai-209.webp", "a": 1, "s": ["img/ai-209.webp"]}, {"n": "Star Galaxy Granite", "c": "DS 9061", "k": "Granite", "g": 9, "i": "img/ai-197.webp", "a": 1, "s": ["img/ai-197.webp"]}, {"n": "Alexander Black Classic", "c": "DS 9062", "k": "Marble", "g": 9, "i": "img/ai-26.webp", "a": 1, "s": ["img/ai-26.webp"]}, {"n": "Nero Marquina", "c": "DS 9063", "k": "Marble", "g": 9, "i": "img/ai-68.webp", "a": 1, "s": ["img/ai-68.webp"]}, {"n": "Sahara Noir", "c": "DS 9064", "k": "Marble", "g": 9, "i": "img/ai-57.webp", "a": 1, "s": ["img/ai-57.webp"]}, {"n": "Beyşehir Black", "c": "DS 9065", "k": "Marble", "g": 9, "i": "img/ai-130.webp", "a": 1, "s": ["img/ai-130.webp"]}, {"n": "Bursa Black", "c": "DS 9066", "k": "Marble", "g": 9, "i": "img/ai-58.webp", "a": 1, "s": ["img/ai-58.webp"]}, {"n": "Absolute Black Granite", "c": "DS 9067", "k": "Granite", "g": 9, "i": "img/ai-123.webp", "a": 1, "s": ["img/ai-123.webp"]}], "P": [{"i": "img/col-kemerburgaz.webp", "t": "Villa · Kemerburgaz, Istanbul", "s": "Vanilla Beige Marble", "c": "Homes & villas"}, {"i": "img/col-konya.webp", "t": "Mosque Complex · Konya", "s": "Galala Limestone", "c": "Mosques & heritage"}, {"i": "img/col-buyukada.webp", "t": "Mansion · Büyükada, Istanbul", "s": "Tundra Gray", "c": "Homes & villas"}, {"i": "img/col-stockholm.webp", "t": "Restaurant Arches and Niches · Stockholm", "s": "Limestone", "c": "Commercial"}, {"i": "img/grid-hungary-lobby.webp", "t": "Hotel Lobby and Reception · Hungary", "s": "Nero Picasso", "c": "Hotels & spas"}, {"i": "img/col-movenpick.webp", "t": "Hotel Spa, Pool and Turkish Bath · Marmara Sea, Istanbul", "s": "Tundra Gray", "c": "Hotels & spas"}, {"i": "img/col-izmir.webp", "t": "Villa · Çeşme, İzmir", "s": "Silver Travertine", "c": "Homes & villas"}, {"i": "img/col-sisli-onyx.webp", "t": "Onyx Bar · Residence, Istanbul", "s": "Satin Onyx", "c": "Commercial"}, {"i": "img/col-edirne.webp", "t": "Palace Restoration · Edirne", "s": "Marmara White", "c": "Mosques & heritage"}, {"i": "img/col-bursa.webp", "t": "Dervish Lodge Fountain · Bursa", "s": "Marmara White", "c": "Mosques & heritage"}, {"i": "img/col-limestone-tatami.webp", "t": "Tatami Limestone Facade", "s": "Limestone", "c": "Homes & villas"}, {"i": "img/col-tundra.webp", "t": "Entrance Hall · Floor and Wall", "s": "Tundra Gray", "c": "Homes & villas"}, {"i": "img/col-classic-light.webp", "t": "Split-Face Garden Wall", "s": "Classic Light Travertine", "c": "Homes & villas"}, {"i": "img/col-taksim.webp", "t": "Mosque · Taksim, Istanbul", "s": "Facade: Limestone and Light Emperador · Floor: Burdur Beige and Dark Emperador", "c": "Mosques & heritage"}, {"i": "img/col-hamam.webp", "t": "Turkish Bath · Hotel, Bosphorus", "s": "Marmara Equator", "c": "Hotels & spas"}, {"i": "img/col-kirklareli.webp", "t": "Villa Terrace · Kırklareli", "s": "Tundra Gray", "c": "Homes & villas"}, {"i": "img/col-silivri.webp", "t": "Farm Pool · Silivri", "s": "Tundra Gray", "c": "Homes & villas"}, {"i": "img/col-ankara.webp", "t": "Hotel Lift Lobby · Ankara", "s": "Sivec", "c": "Hotels & spas"}, {"i": "img/col-hungary-bath.webp", "t": "Hotel Bathroom Vanity · Hungary", "s": "Marmara Panda", "c": "Hotels & spas"}, {"i": "img/col-hungary-counter.webp", "t": "Hotel Vanity Counters · Hungary", "s": "Salmon Onyx · Black Pearl", "c": "Hotels & spas"}, {"i": "img/col-nantes.webp", "t": "Villa Floor · Nantes, France", "s": "Muğla White", "c": "Homes & villas"}, {"i": "img/col-bodrum.webp", "t": "Floor Restoration · Yalıkavak, Bodrum", "s": "Rustic Green Limestone", "c": "Mosques & heritage"}, {"i": "img/col-kirklareli-bath.webp", "t": "Classic Bathroom · Kırklareli", "s": "Burdur Beige", "c": "Homes & villas"}, {"i": "img/col-bursa-gumustepe.webp", "t": "Garden Wall · Gümüştepe, Bursa", "s": "Classic Travertine Cross Cut", "c": "Homes & villas"}, {"i": "img/col-silivri-facade.webp", "t": "Farm House Facade · Silivri", "s": "Limestone", "c": "Homes & villas"}, {"i": "img/col-silivri-villa.webp", "t": "Villa Facade · Silivri", "s": "Travertine", "c": "Homes & villas"}, {"i": "img/col-silivri-mosaic.webp", "t": "Stone Mosaic Panel · Silivri", "s": "Mixed Colour Natural Stone", "c": "Homes & villas"}, {"i": "img/col-maslak.webp", "t": "Residence · Maslak, Istanbul", "s": "Tundra Gray", "c": "Homes & villas"}, {"i": "img/col-mimarsinan.webp", "t": "Villa Fireplace · Mimarsinan", "s": "Travertine", "c": "Homes & villas"}, {"i": "img/col-alacadag.webp", "t": "Limestone Quarry · Alacadağ", "s": "Limestone", "c": "Mosques & heritage"}, {"i": "img/col-yesilyurt.webp", "t": "Limestone Slabs · Yeşilyurt", "s": "Limestone", "c": "Homes & villas"}, {"i": "img/col-huseyinalan.webp", "t": "Mosque · Hüseyinalan, Uludağ", "s": "Travertine", "c": "Mosques & heritage"}, {"i": "img/col-altinova.webp", "t": "Villa Facade · Altınova", "s": "Limestone", "c": "Homes & villas"}, {"i": "img/col-omerli.webp", "t": "Villa Residences · Ömerli", "s": "Muğla White", "c": "Homes & villas"}, {"i": "img/col-maslak-ofis.webp", "t": "Office Lobby · Maslak, Istanbul", "s": "Floor: Vanilla · Border: Light Emperador", "c": "Commercial"}, {"i": "img/grid-uludag-spa.webp", "t": "Hotel Spa and Turkish Bath · Uludağ, Bursa", "s": "Marmara", "c": "Hotels & spas"}, {"i": "img/grid-uskudar-hamam.webp", "t": "Turkish Bath · Üsküdar, Istanbul", "s": "Afyon White", "c": "Hotels & spas"}, {"i": "img/grid-karaagac.webp", "t": "Villa Feature Wall · Karaağaç, Istanbul", "s": "Black Pearl", "c": "Homes & villas"}, {"i": "img/grid-alkent.webp", "t": "Villa · Büyükçekmece, Istanbul", "s": "Mixed Colour Natural Stone", "c": "Homes & villas"}, {"i": "img/grid-zekeriyakoy-bath.webp", "t": "Villa Bathrooms · Zekeriyaköy, Istanbul", "s": "Silver Dragon", "c": "Homes & villas"}, {"i": "img/grid-buyukcekmece-showroom.webp", "t": "Factory Showroom Floors · Büyükçekmece", "s": "Alexander Black", "c": "Commercial"}, {"i": "img/grid-zekeriyakoy-facade.webp", "t": "Villa Facade · Zekeriyaköy, Istanbul", "s": "Limestone", "c": "Homes & villas"}, {"i": "img/grid-sultanbeyli.webp", "t": "Wedding Hall Floors · Sultanbeyli, Istanbul", "s": "Vanilla", "c": "Commercial"}, {"i": "img/grid-usa.webp", "t": "Residence · Fluted Facade and Fireplace Wall · USA", "s": "Limestone", "c": "Homes & villas"}, {"i": "img/col-fior.webp", "t": "Kitchen Countertop and Island", "s": "Fior di Bosco", "c": "Homes & villas"}, {"i": "img/col-fireplace.webp", "t": "Limestone Fireplace Lounge", "s": "Limestone", "c": "Homes & villas"}, {"i": "img/col-mihrap.webp", "t": "Carved Limestone Mihrab", "s": "Limestone", "c": "Mosques & heritage"}, {"i": "img/col-gokturk.webp", "t": "Villa Facade · Göktürk, Istanbul", "s": "", "c": "Homes & villas"}, {"i": "img/col-eskisehir.webp", "t": "Residence Sills and Steps · Eskişehir", "s": "Burdur Beige", "c": "Homes & villas"}, {"i": "img/col-libya.webp", "t": "Export Vanities and Floor Inlays · Libya", "s": "Pietra Grey", "c": "Commercial"}, {"i": "img/col-amorf.webp", "t": "Sculpted Stone Reception Pieces", "s": "Pietra Grey", "c": "Commercial"}, {"i": "img/col-abd.webp", "t": "Residences · Travertine Interiors, Pools and Gates · USA", "s": "Travertine", "c": "Homes & villas"}, {"i": "img/col-clfloor.webp", "t": "Travertine Floors · Kitchen, Hall and Bathroom", "s": "Classic Light Travertine", "c": "Homes & villas"}, {"i": "img/col-dokimeion.webp", "t": "Ancient Dokimeion Marble Heritage · İscehisar", "s": "Dokimeion Marble", "c": "Mosques & heritage"}], "F": {"1": "Beige & gold", "3": "Red & pink", "4": "Violet", "5": "Blue", "6": "Green", "7": "Grey", "8": "Brown", "9": "White & black"}};const WA="905326599619";</script><script>const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let Q=[];try{Q=JSON.parse(localStorage.getItem('dsq')||'[]')}catch(e){}
+const saveQ=()=>{try{localStorage.setItem('dsq',JSON.stringify(Q))}catch(e){};renderQ();syncAdds()};
+const inQ=n=>Q.some(x=>x.n===n);
+function toggleQ(item){if(inQ(item.n)){Q=Q.filter(x=>x.n!==item.n);toast('Removed from your quote list')}else{Q.push(item);toast('Added to your quote list')}saveQ()}
+function toast(t){const el=$('#toast');el.textContent=t;el.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>el.hidden=true,1800)}
+function renderQ(){$('#qcount').textContent=Q.length;$('#qitems').value=Q.map(x=>x.kind+': '+x.n+(x.c?' ('+x.c+')':'')).join('; ');
+ $('#qlist').innerHTML=Q.length?'<h4>Your quote list</h4>'+Q.map((x,i)=>`<div class="qi">${x.i?`<img src="${esc(x.i)}" alt="">`:''}<div>${esc(x.n)}<br><small>${esc(x.kind)}${x.c?' · '+esc(x.c):''}</small></div><button data-rm="${i}" aria-label="Remove">×</button></div>`).join(''):'<p class="qempty">Your quote list is empty. Add stones or designs with the + button and they will be sent with your request.</p>'}
+document.addEventListener('click',e=>{const r=e.target.closest('[data-rm]');if(r){Q.splice(+r.dataset.rm,1);saveQ()}});
+// stones
+let F={g:'',k:'',q:''},shown=18;
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');
+function match(s,f){return(!f.g||s.g==f.g)&&(!f.k||s.k===f.k)&&(!f.q||norm(s.n+' '+s.c+' '+s.k).includes(norm(f.q)))}
+function card(s){return`<div class="sc"><button class="open" data-s="${D.S.indexOf(s)}"><img src="${esc(s.i)}" alt="" loading="lazy">${s.a?'<span class="ai">AI</span>':''}<div class="t">${esc(s.n)}<small>${esc(s.c)} · ${esc(s.k)}</small></div></button><button class="pl${inQ(s.n)?' on':''}" data-q="${D.S.indexOf(s)}" aria-label="Add ${esc(s.n)} to quote">${inQ(s.n)?'✓':'+'}</button></div>`}
+function renderS(){const r=D.S.filter(s=>match(s,F));$('#sgrid').innerHTML=r.slice(0,shown).map(card).join('');
+ $('#rescount').textContent=r.length+' stone'+(r.length==1?'':'s')+(F.g?' in '+D.F[F.g]:'')+(F.k?' · '+F.k:'')+(F.q?' matching “'+F.q+'”':'');
+ $('#moreStones').hidden=r.length<=shown;$('#rack').classList.toggle('sel',!!F.g);$$('.slab').forEach(b=>b.classList.toggle('on',b.dataset.g==F.g))}
+$('#rack').addEventListener('click',e=>{const b=e.target.closest('.slab');if(!b)return;F.g=F.g==b.dataset.g?'':b.dataset.g;shown=18;renderS()});
+$('#typeChips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;F.k=b.dataset.k;$$('#typeChips .chip').forEach(c=>c.classList.toggle('on',c===b));shown=18;renderS()});
+$('#stoneQ').addEventListener('input',e=>{F.q=e.target.value.trim();shown=18;renderS()});
+$('#moreStones').onclick=()=>{shown+=18;renderS()};
+$('#sgrid').addEventListener('click',e=>{const p=e.target.closest('[data-q]');if(p){const s=D.S[p.dataset.q];toggleQ({n:s.n,c:s.c,i:s.i,kind:'Stone'});renderS();return}const o=e.target.closest('[data-s]');if(o)openStone(D.S[o.dataset.s])});
+$('#heroFinder').addEventListener('submit',e=>{e.preventDefault();F={g:$('#hfCol').value,k:$('#hfType').value,q:$('#hfQ').value.trim()};$('#stoneQ').value=F.q;$$('#typeChips .chip').forEach(c=>c.classList.toggle('on',c.dataset.k===F.k));shown=18;renderS();$('#stones').scrollIntoView()});
+// stone modal
+let cur;function openStone(s){cur=s;$('#smImg').src=s.s[0]||s.i;$('#smAi').hidden=!s.a;$('#smCode').textContent=s.c;$('#smName').textContent=s.n;$('#smMeta').textContent=s.k+' · '+D.F[s.g];
+ $('#smThumbs').innerHTML=(s.s.length>1?s.s:[]).map((u,i)=>`<img src="${esc(u)}" class="${i?'':'on'}" alt="">`).join('');
+ $('#smAdd').textContent=inQ(s.n)?'Remove from quote list':'Add to quote list';$('#smWa').href='https://wa.me/'+WA+'?text='+encodeURIComponent('Hello, I would like a price and samples for '+s.n+' ('+s.c+').');show('#stoneModal')}
+$('#smThumbs').addEventListener('click',e=>{if(e.target.tagName=='IMG'){$('#smImg').src=e.target.src;$$('#smThumbs img').forEach(i=>i.classList.toggle('on',i===e.target))}});
+$('#smAdd').onclick=()=>{toggleQ({n:cur.n,c:cur.c,i:cur.i,kind:'Stone'});$('#smAdd').textContent=inQ(cur.n)?'Remove from quote list':'Add to quote list';renderS()};
+// projects
+let C='All',pshown=6,plist=[],pi=0;
+function renderP(){plist=D.P.filter(p=>C=='All'||p.c==C);$('#pgrid').innerHTML=plist.slice(0,pshown).map((p,i)=>`<button data-p="${i}"><img src="${esc(p.i)}" alt="${esc(p.t)}" loading="lazy"><b>${esc(p.t)}</b><span>${esc(p.s)}</span><em>${esc(p.c)}</em></button>`).join('');$('#moreProj').hidden=plist.length<=pshown}
+$('#catChips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;C=b.dataset.c;$$('#catChips .chip').forEach(c=>c.classList.toggle('on',c===b));pshown=6;renderP()});
+$('#moreProj').onclick=()=>{pshown+=6;renderP()};
+$('#pgrid').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b){pi=+b.dataset.p;openP()}});
+function openP(){const p=plist[pi];$('#pmImg').src=p.i;$('#pmT').textContent=p.t;$('#pmS').textContent=p.s;show('#projModal')}
+$('#pmPrev').onclick=()=>{pi=(pi-1+plist.length)%plist.length;openP()};$('#pmNext').onclick=()=>{pi=(pi+1)%plist.length;openP()};
+// designs
+function syncAdds(){$$('[data-add]').forEach(b=>{b.classList.toggle('on',inQ(b.dataset.add));b.textContent=inQ(b.dataset.add)?'Added to quote ✓':'Add to quote'})}
+$$('[data-add]').forEach(b=>b.onclick=()=>toggleQ({n:b.dataset.add,kind:b.dataset.kind,i:b.parentNode.querySelector('img').src}));
+// search
+$('#openSearch').onclick=()=>{show('#searchModal');$('#gsQ').value='';$('#gsRes').innerHTML='';setTimeout(()=>$('#gsQ').focus(),30)};
+$('#gsQ').addEventListener('input',e=>{const q=e.target.value.trim();const r=q?D.S.filter(s=>match(s,{q})).slice(0,8):[];$('#gsRes').innerHTML=r.map(s=>`<button data-s="${D.S.indexOf(s)}"><img src="${esc(s.i)}" alt=""><span>${esc(s.n)}<small>${esc(s.c)} · ${esc(s.k)}</small></span></button>`).join('')||(q?'<p class="note">No stone found. Try another name or ask us on WhatsApp.</p>':'')});
+$('#gsRes').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b){hide($('#searchModal'));openStone(D.S[b.dataset.s])}});
+// modal helpers
+function show(s){$(s).hidden=false;document.body.style.overflow='hidden'}function hide(m){m.hidden=true;if(!$$('.modal').some(x=>!x.hidden))document.body.style.overflow=''}
+$$('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m||e.target.closest('[data-close]'))hide(m)}));
+document.addEventListener('keydown',e=>{if(e.key=='Escape')$$('.modal').forEach(m=>!m.hidden&&hide(m));if(!$('#projModal').hidden){if(e.key=='ArrowRight')$('#pmNext').click();if(e.key=='ArrowLeft')$('#pmPrev').click()}});
+// form
+$('#waSend').onclick=()=>{const f=new FormData($('#qform'));const t=['Hello Docimeon Stone, I would like a quote.','Project: '+f.get('project')+' · '+f.get('use'),f.get('area')?'Area: '+f.get('area')+' m²':'','Finish: '+f.get('finish'),Q.length?'Stones/designs: '+Q.map(x=>x.n+(x.c?' ('+x.c+')':'')).join(', '):'',f.get('country')?'Delivery: '+f.get('country'):'',f.get('samples')?'Please send samples.':'',f.get('message')||''].filter(Boolean).join('\n');window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')};
+$('#qform').addEventListener('submit',e=>{e.preventDefault();const f=e.target;fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()}).then(r=>{if(!r.ok)throw 0;$('#qok').hidden=false;f.reset();Q=[];saveQ()}).catch(()=>toast('Could not send. Please email info@docimeonstone.com or use WhatsApp.'))});
+renderQ();renderS();renderP();syncAdds();
+</script></body></html>
